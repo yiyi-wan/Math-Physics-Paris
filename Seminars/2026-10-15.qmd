@@ -12,11 +12,14 @@ Algebraic structure of 2d rational conformal field theory(2/x)
 This talk introduces VOA modules, their grading structures, and the induced Virasoro action, followed by a discussion of irreducibility and rationality. Examples from Virasoro minimal models will illustrate these concepts. We will then construct contragredient modules and explain how their vertex operators arise geometrically from exchanging zero and infinity on the Riemann sphere, together with the corresponding changes of local coordinates.
 
 ### Video  
-[Video 2026-10-08](https://drive.google.com/file/d/1u-SgDpwotqgNnt8KB89nTXM2oGCSpE8Z/view?usp=sharing)
+[Video 2026-10-15](https://drive.google.com/file/d/1gsdfWrJMuBGvtPVVCfKmkh1FAJuRPwA1/view?usp=sharing)
 
 ### Notes
-[Notes 2026-10-08](https://drive.google.com/file/d/1nbXrlf-Pquhu3fnMC3YtmvoYElqjTbeC/view?usp=sharing)
+[Notes 2026-10-15](https://drive.google.com/file/d/1nbXrlf-Pquhu3fnMC3YtmvoYElqjTbeC/view?usp=sharing)
 
 ### Resources  
 - [Lectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)](https://arxiv.org/abs/2305.03822)
 - [Conformal field theory and a new geometry (Liang Kong)](https://arxiv.org/abs/1107.3649)
+- [Rationality of Virasoro Vertex Operator Algebras (Weiqiang Wang)](https://drive.google.com/file/d/110T6t9f5yrEUFMb6KXKyhYvCBct8xW9Y/view?usp=sharing)
+- [On Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)](https://drive.google.com/file/d/1OWs6wnxUxkXYRe2EK5qNorWdYjGPcupC/view?usp=sharing)
+- [Introduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)](https://drive.google.com/file/d/1Sl-4f96gm7nfnfcHQ7AeI0DKsgvo2f-m/view?usp=sharing)

@@ -2,6 +2,12 @@
 title: "Seminars"
 ---
 
+::: {.seminar-archive}
+
+- [Nov 19, 2026: Algebraic structure of 2d rational conformal field theory (5/x)](2026-11-19.qmd)
+- [Nov 12, 2026: Anyon condensation and tensor categories](2026-11-12.qmd)
+- [Oct 29, 2026: Algebraic structure of 2d rational conformal field theory(4/x)](2026-10-29.qmd)
+- [Oct 22, 2026: Algebraic structure of 2d rational conformal field theory(3/x)](2026-10-22.qmd)
 - [Oct 15, 2026: Algebraic structure of 2d rational conformal field theory(2/x)](2026-10-15.qmd)
 - [Oct 08, 2026: Algebraic structure of 2d rational conformal field theory(1/x)](2026-10-08.qmd)
 - [Jun 27, 2026: Gapless edges of 2d topological orders and enriched monoidal categories](2026-06-27.qmd)
@@ -68,3 +74,5 @@ title: "Seminars"
 - [Mar 22, 2025: TQFT (3) --- Yang-Mills Theory](2025-03-22(2).qmd)
 - [Mar 22, 2025: TQFT (2) --- Basic Concepts of Higher-form Symmetries](2025-03-22(1).qmd)
 - [Mar 15, 2025: TQFT (1) --- Axiomatic Construction of TQFT](2025-03-15.qmd)   
+
+:::

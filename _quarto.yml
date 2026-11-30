@@ -5,9 +5,9 @@ project:
 
 website:
   title: "Math-Physics Paris"
-  favicon: logo02.png
+  favicon: logo03.png
   navbar:
-    logo: logo02.png
+    logo: logo03.png
     right:
       - text: "Home"
         href: index.qmd        
@@ -19,12 +19,6 @@ website:
             href: Seminars/seminars.qmd
           - text: "Projects"
             href: Projects/projects.qmd
-      - text: "Discussions"
-        menu: 
-          - text: "Papers"
-            href: Papers/papers.qmd
-          - text: "Puzzles"
-            href: Puzzles/puzzles.qmd
       - text: "Contact"
         href: Contact/contact.qmd
         

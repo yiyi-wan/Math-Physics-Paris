@@ -1,0 +1,22 @@
+---
+title: "Oct 29, 2026"
+---
+
+## Speaker
+Chenxi Zeng
+
+### Theme
+Algebraic structure of 2d rational conformal field theory(4/x)
+
+### Abstract
+Under suitable conditions, Yizhi Huang proved that the category of modules of a vertex operator algebra admits a natural structure of modular tensor category. In this seminar, we will outline the main constructions and ideas underlying this result, including the roles of intertwining operators, the Verlinde formula, and the modular transformation matrix. Given the complexity of the theory, we will focus on the overall proof strategy and the meaning of the key structures, rather than verify every categorical axiom in detail.
+
+### Video  
+[Video 2026-10-29](https://drive.google.com/file/d/19IZ1UdHGt9jaKDB_2Pj03smJX-bNRcE6/view?usp=sharing)
+
+### Notes
+[Notes 2026-10-29]()
+
+### Resources  
+- [On Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)](https://drive.google.com/file/d/1OWs6wnxUxkXYRe2EK5qNorWdYjGPcupC/view?usp=sharing)
+- [Introduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)](https://drive.google.com/file/d/1Sl-4f96gm7nfnfcHQ7AeI0DKsgvo2f-m/view?usp=sharing)

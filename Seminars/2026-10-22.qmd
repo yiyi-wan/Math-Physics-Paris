@@ -1,0 +1,22 @@
+---
+title: "Oct 22, 2026"
+---
+
+## Speaker
+Xingyu Chen
+
+### Theme
+Algebraic structure of 2d rational conformal field theory(3/x)
+
+### Abstract
+This seminar introduces intertwining operators for vertex operator algebras, building on the VOA and module structures discussed in the previous seminars. We begin with an analogy to Lie algebra representation theory, which motivates the definition and Jacobi identity of intertwining operators. We then show how ordinary vertex operators and module actions arise as special cases, and derive the basic properties of intertwining operators, including commutator relations, Virasoro covariance, and conformal-weight constraints. Finally, we discuss fusion rules, skew-symmetry, adjoint intertwining operators, and their connection to contragredient modules and duality. If time permits, we will also discuss the motivation and construction of Virasoro minimal models.
+
+### Video  
+[Video 2026-10-22](https://drive.google.com/file/d/1eBmlupbEBMY5MbzPHXT1EDWXd9tsDH2r/view?usp=sharing)
+
+### Notes
+[Notes 2026-10-22](https://drive.google.com/file/d/1zJHlOUGPdBnVva3bu9N8SuthqOBXPTw7/view?usp=sharing)
+
+### Resources  
+- [On Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)](https://drive.google.com/file/d/1OWs6wnxUxkXYRe2EK5qNorWdYjGPcupC/view?usp=sharing)
+- [Introduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)](https://drive.google.com/file/d/1Sl-4f96gm7nfnfcHQ7AeI0DKsgvo2f-m/view?usp=sharing)

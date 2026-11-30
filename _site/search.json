@@ -14,242 +14,256 @@
     "text": "Anomalies\nModular Structures"
   },
   {
-    "objectID": "Seminars/2026-04-11.html",
-    "href": "Seminars/2026-04-11.html",
-    "title": "Apr 11, 2026",
+    "objectID": "Seminars/2026-04-04.html",
+    "href": "Seminars/2026-04-04.html",
+    "title": "Apr 04, 2026",
     "section": "",
-    "text": "Chen Wei\n\n\nAn Invitation to Topological Orders and Category Theory (3)\n\n\n\nWe explore how anyonic excitations (or particle‑like topological defects) are organized into unitary modular tensor categories, whose braiding data encode fractional and non‑abelian statistics. The nondegeneracy condition, captured by the Müger center, is shown to be equivalent to anomaly freedom, guaranteeing a consistent definition on closed manifolds. This framework provides a complete and rigorous classification of 2d topological orders.\n\n\n\nVideo 2026-04-11\n\n\n\nNotes 2026-04-11\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
+    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (3)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-04\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-04-11.html#speaker",
-    "href": "Seminars/2026-04-11.html#speaker",
-    "title": "Apr 11, 2026",
+    "objectID": "Seminars/2026-04-04.html#speaker",
+    "href": "Seminars/2026-04-04.html#speaker",
+    "title": "Apr 04, 2026",
     "section": "",
-    "text": "Chen Wei\n\n\nAn Invitation to Topological Orders and Category Theory (3)\n\n\n\nWe explore how anyonic excitations (or particle‑like topological defects) are organized into unitary modular tensor categories, whose braiding data encode fractional and non‑abelian statistics. The nondegeneracy condition, captured by the Müger center, is shown to be equivalent to anomaly freedom, guaranteeing a consistent definition on closed manifolds. This framework provides a complete and rigorous classification of 2d topological orders.\n\n\n\nVideo 2026-04-11\n\n\n\nNotes 2026-04-11\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
+    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (3)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-04\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-01-31.html",
-    "href": "Seminars/2026-01-31.html",
-    "title": "Jan 31, 2026",
+    "objectID": "Seminars/2025-08-09.html",
+    "href": "Seminars/2025-08-09.html",
+    "title": "Aug 09, 2025",
     "section": "",
-    "text": "Weicheng Ye\n\n\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension\n\n\n\nWe establish a comprehensive framework for characterizing the infrared (IR) phases of a fermionic quantum theory in three spatial dimensions, based on its quantum anomalies associated with a finite symmetry. We uncover a fundamental dichotomy among these anomalies: the first class of anomalies can always be realized by symmetric gapped states, while the second class can never be realized by gapped states without breaking the given symmetry, establishing the phenomenon of symmetry-enforced gaplessness in these settings. Moreover, we write down the candidate gapped states that theories with the first class of anomalies can flow to in the IR. As an application, we provide concrete predictions of the IR phases of (3+1)-dimensional gauge theories based on our results. Our results also suggest that systems with discrete chiral anomalies cannot be gapped out by adding arbitrary bosonic degrees of freedom.\n\n\n\n\nVideo 2026-01-31\n\n\n\n\n\nNotes 2026-01-31\n\n\n\n\n\nHow to Build Anomalous (3+1)d Topological Quantum Field Theories (Arun Debray, Weicheng Ye, Matthew Yu)\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension (Arun Debray, Matthew Yu, Weicheng Ye)"
+    "text": "Yuxiao Xie\n\n\nIntroduction to 2d Conformal Field Theory\n\n\n\nThe purpose of this talk is to interpret the main ingredients of two-dimensional Euclidean conformal field theory in terms of path integrals, including states, fields, the state-field correspondence, the Virasoro algebra, and operator product expansions. This led us to Segal’s axiomatization of conformal field theory, which defines a conformal field theory as a projective functor from the cobordism category of Riemann surfaces to the category of Hilbert spaces, whence the conformal bootstrap is understood as a consequence of the gluing axiom. This perspective has the advantage of elucidating the link between conformal field theory and conformal geometry—especially with Teichmüller theory—and, in the case of Liouville theory, it has recently been given a mathematically rigorous construction.\n\n\n\nVideo 2025-08-09\n\n\n\n共形场论的 Segal 公理化 (谢雨潇)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
   },
   {
-    "objectID": "Seminars/2026-01-31.html#speaker",
-    "href": "Seminars/2026-01-31.html#speaker",
-    "title": "Jan 31, 2026",
+    "objectID": "Seminars/2025-08-09.html#speaker",
+    "href": "Seminars/2025-08-09.html#speaker",
+    "title": "Aug 09, 2025",
     "section": "",
-    "text": "Weicheng Ye\n\n\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension\n\n\n\nWe establish a comprehensive framework for characterizing the infrared (IR) phases of a fermionic quantum theory in three spatial dimensions, based on its quantum anomalies associated with a finite symmetry. We uncover a fundamental dichotomy among these anomalies: the first class of anomalies can always be realized by symmetric gapped states, while the second class can never be realized by gapped states without breaking the given symmetry, establishing the phenomenon of symmetry-enforced gaplessness in these settings. Moreover, we write down the candidate gapped states that theories with the first class of anomalies can flow to in the IR. As an application, we provide concrete predictions of the IR phases of (3+1)-dimensional gauge theories based on our results. Our results also suggest that systems with discrete chiral anomalies cannot be gapped out by adding arbitrary bosonic degrees of freedom.\n\n\n\n\nVideo 2026-01-31\n\n\n\n\n\nNotes 2026-01-31\n\n\n\n\n\nHow to Build Anomalous (3+1)d Topological Quantum Field Theories (Arun Debray, Weicheng Ye, Matthew Yu)\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension (Arun Debray, Matthew Yu, Weicheng Ye)"
+    "text": "Yuxiao Xie\n\n\nIntroduction to 2d Conformal Field Theory\n\n\n\nThe purpose of this talk is to interpret the main ingredients of two-dimensional Euclidean conformal field theory in terms of path integrals, including states, fields, the state-field correspondence, the Virasoro algebra, and operator product expansions. This led us to Segal’s axiomatization of conformal field theory, which defines a conformal field theory as a projective functor from the cobordism category of Riemann surfaces to the category of Hilbert spaces, whence the conformal bootstrap is understood as a consequence of the gluing axiom. This perspective has the advantage of elucidating the link between conformal field theory and conformal geometry—especially with Teichmüller theory—and, in the case of Liouville theory, it has recently been given a mathematically rigorous construction.\n\n\n\nVideo 2025-08-09\n\n\n\n共形场论的 Segal 公理化 (谢雨潇)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
   },
   {
-    "objectID": "Seminars/2025-03-29.html",
-    "href": "Seminars/2025-03-29.html",
-    "title": "Mar 29, 2025",
+    "objectID": "Seminars/2026-04-25(2).html",
+    "href": "Seminars/2026-04-25(2).html",
+    "title": "Apr 25, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nChiral Anomaly\n\n\n\nWe began by reviewing the derivation of Noether’s theorem in classical field theory, and then introduced the Ward identity in the context of quantum field theory. Using the example of a massless Dirac fermion, we investigated the emergence of the chiral anomaly and analyzed the breaking of axial symmetry, leading to a non-vanishing divergence of the conserved current. This phenomenon is then connected to the Atiyah–Singer index theorem, allowing us to compute the partition function on a compact 4d manifold without gravity. Finally, we applied the generalized Atiyah–Patodi–Singer index theorem to extend our conclusions to the case of 3+1d topological insulators.\n\n\n\nVideo 2025-03-29\n\n\n\nNotes 2025-03-29\n\n\n\n\nGauge Theory (David Tong)\nTopological Field Theory of Time-Reversal Invariant Insulators (Xiao-Liang Qi, Taylor Hughes and Shou-Cheng Zhang)"
+    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (4)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-25\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2025-03-29.html#speaker",
-    "href": "Seminars/2025-03-29.html#speaker",
-    "title": "Mar 29, 2025",
+    "objectID": "Seminars/2026-04-25(2).html#speaker",
+    "href": "Seminars/2026-04-25(2).html#speaker",
+    "title": "Apr 25, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nChiral Anomaly\n\n\n\nWe began by reviewing the derivation of Noether’s theorem in classical field theory, and then introduced the Ward identity in the context of quantum field theory. Using the example of a massless Dirac fermion, we investigated the emergence of the chiral anomaly and analyzed the breaking of axial symmetry, leading to a non-vanishing divergence of the conserved current. This phenomenon is then connected to the Atiyah–Singer index theorem, allowing us to compute the partition function on a compact 4d manifold without gravity. Finally, we applied the generalized Atiyah–Patodi–Singer index theorem to extend our conclusions to the case of 3+1d topological insulators.\n\n\n\nVideo 2025-03-29\n\n\n\nNotes 2025-03-29\n\n\n\n\nGauge Theory (David Tong)\nTopological Field Theory of Time-Reversal Invariant Insulators (Xiao-Liang Qi, Taylor Hughes and Shou-Cheng Zhang)"
+    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (4)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-25\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-03-21(2).html",
-    "href": "Seminars/2026-03-21(2).html",
-    "title": "Mar 21, 2026",
+    "objectID": "Seminars/2025-03-15.html",
+    "href": "Seminars/2025-03-15.html",
+    "title": "Mar 15, 2025",
     "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (2)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-03-21\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
+    "text": "Ran Luo\n\n\nAxiomatic Construction of TQFT\n\n\n\nIn this session, we began by exploring the boundaries in topological quantum field theory (TQFT), followed by a review of the notion of quantum anomalies and their implications. We then discussed how invariants can be described in a more axiomatic framework. The session continued with an investigation into boundary invariants and spin structures.\n\n\n\nVideo 2025-03-15\n\n\n\nNotes 2025-03-15\n\n\n\n\nTopological Quantum Field Theory (M. Atiyah)"
   },
   {
-    "objectID": "Seminars/2026-03-21(2).html#speaker",
-    "href": "Seminars/2026-03-21(2).html#speaker",
-    "title": "Mar 21, 2026",
+    "objectID": "Seminars/2025-03-15.html#speaker",
+    "href": "Seminars/2025-03-15.html#speaker",
+    "title": "Mar 15, 2025",
     "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (2)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-03-21\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
+    "text": "Ran Luo\n\n\nAxiomatic Construction of TQFT\n\n\n\nIn this session, we began by exploring the boundaries in topological quantum field theory (TQFT), followed by a review of the notion of quantum anomalies and their implications. We then discussed how invariants can be described in a more axiomatic framework. The session continued with an investigation into boundary invariants and spin structures.\n\n\n\nVideo 2025-03-15\n\n\n\nNotes 2025-03-15\n\n\n\n\nTopological Quantum Field Theory (M. Atiyah)"
   },
   {
-    "objectID": "Seminars/2025-11-15.html",
-    "href": "Seminars/2025-11-15.html",
-    "title": "Nov 15, 2025",
+    "objectID": "Seminars/2025-11-29.html",
+    "href": "Seminars/2025-11-29.html",
+    "title": "Nov 29, 2025",
     "section": "",
-    "text": "Weiguang Cao\n\n\nNon-invertible Symmetries and SPT on Lattice\n\n\n\nI will discuss noninvertible symmetries and the associated noninvertible symmetry-protected topological (NISPT) phases in lattice systems. I will begin with the simplest example, the Kramers–Wannier (KW) duality symmetry, which arises from gauging a \\(\\mathbb Z_2\\) symmetry on the lattice. I will then explain how more elaborate noninvertible symmetries, such as Rep\\((D_8)\\), can be generated from KW via a sandwich construction. These new symmetries naturally give rise to new quantum phases of matter. Using a duality-based method, I will show how to classify NISPTs and realize them explicitly in lattice models. The resulting constructions provide concrete platforms that can be probed numerically and, potentially, in future experiments.\n\n\n\n\nVideo 2025-11-15\n\n\n\n\n\nNotes 2025-11-15\n\n\n\n\n\nTensor Networks for Non-invertible Symmetries in 3+1d and Beyond (Pranay Gorantla, Shu-Heng Shao, and Nathanan Tantivasadakarn)\nCluster State as a Non-invertible Symmetry Protected Topological Phase (Sahand Seifnashri, Shu-Heng Shao)\nDuality Viewpoint of Noninvertible Symmetry Protected Topological Phases (Weiguang Cao, Masahito Yamazaki, and Linhao Li)"
+    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (1)\n\n\n\nIn this talk, I will give an introductory overview of quantum field theories whose global symmetries are described by quantum groups rather than ordinary groups. I will explain why operators in such theories often become non-local and can be understood as endpoints of topological line operators. Using a simple example with \\(U_q(\\mathfrak{sl}_2)\\) symmetry, we will see how quantum groups constrain correlation functions and how these ideas help solve the model.\n\n\n\n\nVideo 2025-11-29\n\n\n\n\n\nNotes 2025-11-29\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)"
   },
   {
-    "objectID": "Seminars/2025-11-15.html#speaker",
-    "href": "Seminars/2025-11-15.html#speaker",
-    "title": "Nov 15, 2025",
+    "objectID": "Seminars/2025-11-29.html#speaker",
+    "href": "Seminars/2025-11-29.html#speaker",
+    "title": "Nov 29, 2025",
     "section": "",
-    "text": "Weiguang Cao\n\n\nNon-invertible Symmetries and SPT on Lattice\n\n\n\nI will discuss noninvertible symmetries and the associated noninvertible symmetry-protected topological (NISPT) phases in lattice systems. I will begin with the simplest example, the Kramers–Wannier (KW) duality symmetry, which arises from gauging a \\(\\mathbb Z_2\\) symmetry on the lattice. I will then explain how more elaborate noninvertible symmetries, such as Rep\\((D_8)\\), can be generated from KW via a sandwich construction. These new symmetries naturally give rise to new quantum phases of matter. Using a duality-based method, I will show how to classify NISPTs and realize them explicitly in lattice models. The resulting constructions provide concrete platforms that can be probed numerically and, potentially, in future experiments.\n\n\n\n\nVideo 2025-11-15\n\n\n\n\n\nNotes 2025-11-15\n\n\n\n\n\nTensor Networks for Non-invertible Symmetries in 3+1d and Beyond (Pranay Gorantla, Shu-Heng Shao, and Nathanan Tantivasadakarn)\nCluster State as a Non-invertible Symmetry Protected Topological Phase (Sahand Seifnashri, Shu-Heng Shao)\nDuality Viewpoint of Noninvertible Symmetry Protected Topological Phases (Weiguang Cao, Masahito Yamazaki, and Linhao Li)"
+    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (1)\n\n\n\nIn this talk, I will give an introductory overview of quantum field theories whose global symmetries are described by quantum groups rather than ordinary groups. I will explain why operators in such theories often become non-local and can be understood as endpoints of topological line operators. Using a simple example with \\(U_q(\\mathfrak{sl}_2)\\) symmetry, we will see how quantum groups constrain correlation functions and how these ideas help solve the model.\n\n\n\n\nVideo 2025-11-29\n\n\n\n\n\nNotes 2025-11-29\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)"
   },
   {
-    "objectID": "Seminars/2026-01-24.html",
-    "href": "Seminars/2026-01-24.html",
-    "title": "Jan 24, 2026",
+    "objectID": "Seminars/2025-11-01.html",
+    "href": "Seminars/2025-11-01.html",
+    "title": "Nov 01, 2025",
     "section": "",
-    "text": "Zhongkai Tao\n\n\nSome Spectral Theory Problems in Condensed Matter Physics\n\n\n\nIn this talk, I will discuss some fundamental spectral theory problems arising from recent studies in condensed matter physics. The main topics include the spectral structure of periodic operators on ^n, as well as the study of magic angles and flat bands in models of twisted bilayer graphene, which provide a particularly interesting class of periodic operators.\n\n\n\n\nVideo 2026-01-24\n\n\n\n\n\nNotes 2026-01-24\n\n\n\n\n/"
+    "text": "Zheng Zhou\n\n\nAn Introduction to Studying 3D CFTs on the Fuzzy Sphere\n\n\n\nConformal field theories are central to modern condensed matter and high energy physics. Their solutions in space-time dimensions higher than two remain challenging. The fuzzy sphere regularisation is a recently-proposed method to address this problem. In this talk, I will introduce how fuzzy sphere helps studying CFTs in 3D through the simplest example of the 3D Ising CFT. I will then review its development since the proposal. This talk will be partly based on arXiv:2503.00100.\n\n\n\n\nVideo 2025-11-01\n\n\n\n\n\nSlides 2025-11-01\n\n\n\n\n\nA New Series of 3D CFTs with \\(Sp(N)\\) Global Symmetry on Fuzzy Sphere（Zheng Zhou, Yin-Chen He）\nFuzzifiED : Julia Package for Numerics on the Fuzzy Sphere (Zheng Zhou)"
   },
   {
-    "objectID": "Seminars/2026-01-24.html#speaker",
-    "href": "Seminars/2026-01-24.html#speaker",
-    "title": "Jan 24, 2026",
+    "objectID": "Seminars/2025-11-01.html#speaker",
+    "href": "Seminars/2025-11-01.html#speaker",
+    "title": "Nov 01, 2025",
     "section": "",
-    "text": "Zhongkai Tao\n\n\nSome Spectral Theory Problems in Condensed Matter Physics\n\n\n\nIn this talk, I will discuss some fundamental spectral theory problems arising from recent studies in condensed matter physics. The main topics include the spectral structure of periodic operators on ^n, as well as the study of magic angles and flat bands in models of twisted bilayer graphene, which provide a particularly interesting class of periodic operators.\n\n\n\n\nVideo 2026-01-24\n\n\n\n\n\nNotes 2026-01-24\n\n\n\n\n/"
+    "text": "Zheng Zhou\n\n\nAn Introduction to Studying 3D CFTs on the Fuzzy Sphere\n\n\n\nConformal field theories are central to modern condensed matter and high energy physics. Their solutions in space-time dimensions higher than two remain challenging. The fuzzy sphere regularisation is a recently-proposed method to address this problem. In this talk, I will introduce how fuzzy sphere helps studying CFTs in 3D through the simplest example of the 3D Ising CFT. I will then review its development since the proposal. This talk will be partly based on arXiv:2503.00100.\n\n\n\n\nVideo 2025-11-01\n\n\n\n\n\nSlides 2025-11-01\n\n\n\n\n\nA New Series of 3D CFTs with \\(Sp(N)\\) Global Symmetry on Fuzzy Sphere（Zheng Zhou, Yin-Chen He）\nFuzzifiED : Julia Package for Numerics on the Fuzzy Sphere (Zheng Zhou)"
   },
   {
-    "objectID": "Seminars/2025-08-23.html",
-    "href": "Seminars/2025-08-23.html",
-    "title": "Aug 23, 2025",
+    "objectID": "Seminars/2026-06-06.html",
+    "href": "Seminars/2026-06-06.html",
+    "title": "Jun 06, 2026",
     "section": "",
-    "text": "Yuxiao Xie\n\n\nConstruction of Liouville Conformal Field Theory\n\n\n\nIn this talk, we introduced the main ideas in the mathematical construction of the path integrals in Liouville Conformal Field Theory. Taking inspiration from the finite-dimensional case, the Dirichlet energy term leads to the definition of Gaussian Free Fields, a probabilistic tool for studying infinite-dimensional Gaussian integrals. The linear curvature term amounts to a translation on this space, a process known as the Girsanov transform. Finally, the Liouville potential term is defined by introducing the Gaussian Multiplicative Chaos.\n\n\n\nVideo 2025-08-23\n\n\n\nLiouville CFT (Yuxiao Xie)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
+    "text": "Chenxi Zeng\n\n\nBoundary-bulk relation in topological orders\n\n\n\nWe study the relation between an anomaly-free n+1D topological order and its nD gapped boundary phases by the introducing the notion of morphism between two topological orders of the same dimension. We argue that the n+1D bulk anomaly-free topological order for a given nD gapped boundary phase is unique. We show that the n+1D “bulk” phase is given by the “center” of the nD boundary phase. In other words, the geometric notion of the “bulk” corresponds precisely to the algebraic notion of the “center”. We achieve this by first introducing the notion of a morphism between two (potentially anomalous) topological orders of the same dimension, then proving that the notion of the “bulk” satisfies the same universal property as that of the “center” of an algebra in mathematics, i.e. “bulk = center”. The entire argument does notrequire us to know the precise mathematical description of a (potentially anomalous) topological order. This lecture closely follow the paper 1702.00673.\n\n\n\nVideo 2026-06-06\n\n\n\n/\n\n\n\n\nBoundary-bulk relation in topological orders (Liang Kong, Xiao-Gang Wen, Hao Zheng)"
   },
   {
-    "objectID": "Seminars/2025-08-23.html#speaker",
-    "href": "Seminars/2025-08-23.html#speaker",
-    "title": "Aug 23, 2025",
+    "objectID": "Seminars/2026-06-06.html#speaker",
+    "href": "Seminars/2026-06-06.html#speaker",
+    "title": "Jun 06, 2026",
     "section": "",
-    "text": "Yuxiao Xie\n\n\nConstruction of Liouville Conformal Field Theory\n\n\n\nIn this talk, we introduced the main ideas in the mathematical construction of the path integrals in Liouville Conformal Field Theory. Taking inspiration from the finite-dimensional case, the Dirichlet energy term leads to the definition of Gaussian Free Fields, a probabilistic tool for studying infinite-dimensional Gaussian integrals. The linear curvature term amounts to a translation on this space, a process known as the Girsanov transform. Finally, the Liouville potential term is defined by introducing the Gaussian Multiplicative Chaos.\n\n\n\nVideo 2025-08-23\n\n\n\nLiouville CFT (Yuxiao Xie)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
+    "text": "Chenxi Zeng\n\n\nBoundary-bulk relation in topological orders\n\n\n\nWe study the relation between an anomaly-free n+1D topological order and its nD gapped boundary phases by the introducing the notion of morphism between two topological orders of the same dimension. We argue that the n+1D bulk anomaly-free topological order for a given nD gapped boundary phase is unique. We show that the n+1D “bulk” phase is given by the “center” of the nD boundary phase. In other words, the geometric notion of the “bulk” corresponds precisely to the algebraic notion of the “center”. We achieve this by first introducing the notion of a morphism between two (potentially anomalous) topological orders of the same dimension, then proving that the notion of the “bulk” satisfies the same universal property as that of the “center” of an algebra in mathematics, i.e. “bulk = center”. The entire argument does notrequire us to know the precise mathematical description of a (potentially anomalous) topological order. This lecture closely follow the paper 1702.00673.\n\n\n\nVideo 2026-06-06\n\n\n\n/\n\n\n\n\nBoundary-bulk relation in topological orders (Liang Kong, Xiao-Gang Wen, Hao Zheng)"
   },
   {
-    "objectID": "Seminars/2026-05-30.html",
-    "href": "Seminars/2026-05-30.html",
+    "objectID": "Seminars/2025-12-20.html",
+    "href": "Seminars/2025-12-20.html",
+    "title": "Dec 20, 2025",
+    "section": "",
+    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (3)\n\n\n\nWe study a conformal field theory that arises in the infinite-volume limit of a spin chain with \\(U_q(\\mathfrak{sl}_2)\\) global symmetry. Most operators in the theory are defect-ending operators which allows \\(U_q(\\mathfrak{sl}_2)\\) symmetry transformations to act on them in a consistent way. We use Coulomb gas techniques to construct correlation functions and compute all OPE coefficients of the model, as well as to prove that the properties imposed by the quantum group symmetry are indeed satisfied by the correlation functions. In particular, we treat the non-chiral operators present in the theory. Free boson realization elucidates the origin of the defects attached to the operators. We also comment on the role of quantum group in generalized minimal models.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n\nNotes 2025-12-20\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)\nQuantum Groups as Global Symmetries II. Coulomb Gas Construction (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan, Aleksandr Zhabin)"
+  },
+  {
+    "objectID": "Seminars/2025-12-20.html#speaker",
+    "href": "Seminars/2025-12-20.html#speaker",
+    "title": "Dec 20, 2025",
+    "section": "",
+    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (3)\n\n\n\nWe study a conformal field theory that arises in the infinite-volume limit of a spin chain with \\(U_q(\\mathfrak{sl}_2)\\) global symmetry. Most operators in the theory are defect-ending operators which allows \\(U_q(\\mathfrak{sl}_2)\\) symmetry transformations to act on them in a consistent way. We use Coulomb gas techniques to construct correlation functions and compute all OPE coefficients of the model, as well as to prove that the properties imposed by the quantum group symmetry are indeed satisfied by the correlation functions. In particular, we treat the non-chiral operators present in the theory. Free boson realization elucidates the origin of the defects attached to the operators. We also comment on the role of quantum group in generalized minimal models.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n\nNotes 2025-12-20\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)\nQuantum Groups as Global Symmetries II. Coulomb Gas Construction (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan, Aleksandr Zhabin)"
+  },
+  {
+    "objectID": "Seminars/2025-05-10.html",
+    "href": "Seminars/2025-05-10.html",
+    "title": "May 10, 2025",
+    "section": "",
+    "text": "Yicheng Zhou\n\n\nTopological K-theory\n\n\n\nWe began by focusing on topological K-theory for topological spaces, aiming to clarify its foundational concepts and derive several essential properties. We then explored algebraic K-theory for \\(C^*\\)-algebras and compared it with topological K-theory through concrete examples. Finally, we introduced the notion of “spectrum–algebra correspondence” to establish an intuitive connection between the two theories.\n\n\n\nVideo 2025-05-10\n\n\n\nNotes 2025-05-10\n\n\n\n\nK-Theory and Elliptic Operators (Gregory D. Landweber)"
+  },
+  {
+    "objectID": "Seminars/2025-05-10.html#speaker",
+    "href": "Seminars/2025-05-10.html#speaker",
+    "title": "May 10, 2025",
+    "section": "",
+    "text": "Yicheng Zhou\n\n\nTopological K-theory\n\n\n\nWe began by focusing on topological K-theory for topological spaces, aiming to clarify its foundational concepts and derive several essential properties. We then explored algebraic K-theory for \\(C^*\\)-algebras and compared it with topological K-theory through concrete examples. Finally, we introduced the notion of “spectrum–algebra correspondence” to establish an intuitive connection between the two theories.\n\n\n\nVideo 2025-05-10\n\n\n\nNotes 2025-05-10\n\n\n\n\nK-Theory and Elliptic Operators (Gregory D. Landweber)"
+  },
+  {
+    "objectID": "Seminars/2025-10-25.html",
+    "href": "Seminars/2025-10-25.html",
+    "title": "Oct 25, 2025",
+    "section": "",
+    "text": "Ran Luo\n\n\nAnomaly from Moving Defects for Continuous Symmetries\n\n\n\nSymmetries and their anomalies in quantum field theories has been of great concern for decades. Predecessors has developed a comprehensive framework for ’t Hooft anomalies, which is described by a topological quantum field theory of 1-higher dimension (or equivalently, invertible field theory, symmetry-protected topological phase). We introduce the basic background of anomaly given by characteristic classes (anomaly polynomials), and derive a bridge towards principal bundles with flat connection within which we construct the generalized global symmetries.\nThe center of this work [2510.14722] is to show that the anomaly of Lie group symmetries can be probed by defect F-moves, exactly analogous to the case of anomalous discrete group symmetries. We present an explicit calculation of the gauge configuration and transformation corresponding to this F-move, and obtain a phase factor described by a class in Lie group cohomology with discrete topology.\n\n\n\nVideo 2025-10-25\n\n\n\nNotes 2025-10-25\n\n\n\n\nAnomaly of Continuous Symmetries from Topological Defect Network (Qiang Jia, Ran Luo, Jiahua Tian, Yi-Nan Wang, Yi Zhang)"
+  },
+  {
+    "objectID": "Seminars/2025-10-25.html#speaker",
+    "href": "Seminars/2025-10-25.html#speaker",
+    "title": "Oct 25, 2025",
+    "section": "",
+    "text": "Ran Luo\n\n\nAnomaly from Moving Defects for Continuous Symmetries\n\n\n\nSymmetries and their anomalies in quantum field theories has been of great concern for decades. Predecessors has developed a comprehensive framework for ’t Hooft anomalies, which is described by a topological quantum field theory of 1-higher dimension (or equivalently, invertible field theory, symmetry-protected topological phase). We introduce the basic background of anomaly given by characteristic classes (anomaly polynomials), and derive a bridge towards principal bundles with flat connection within which we construct the generalized global symmetries.\nThe center of this work [2510.14722] is to show that the anomaly of Lie group symmetries can be probed by defect F-moves, exactly analogous to the case of anomalous discrete group symmetries. We present an explicit calculation of the gauge configuration and transformation corresponding to this F-move, and obtain a phase factor described by a class in Lie group cohomology with discrete topology.\n\n\n\nVideo 2025-10-25\n\n\n\nNotes 2025-10-25\n\n\n\n\nAnomaly of Continuous Symmetries from Topological Defect Network (Qiang Jia, Ran Luo, Jiahua Tian, Yi-Nan Wang, Yi Zhang)"
+  },
+  {
+    "objectID": "Seminars/2025-03-22(2).html",
+    "href": "Seminars/2025-03-22(2).html",
+    "title": "Mar 22, 2025",
+    "section": "",
+    "text": "Yiyi Wan\n\n\nYang-Mills Theory\n\n\n\nWe began with the foundational definitions of principal bundles and explored the associated notions of connection and curvature. Building on this framework, we introduced the Yang–Mills action within the context of gauge theory and discussed its physical and mathematical significance.\n\n\n\nVideo(2) 2025-03-22\n\n\n\nNotes(2) 2025-03-22\n\n\n\n\nPrincipal Bundles: the Classical Case (Stephen Bruce Sontz)"
+  },
+  {
+    "objectID": "Seminars/2025-03-22(2).html#speaker",
+    "href": "Seminars/2025-03-22(2).html#speaker",
+    "title": "Mar 22, 2025",
+    "section": "",
+    "text": "Yiyi Wan\n\n\nYang-Mills Theory\n\n\n\nWe began with the foundational definitions of principal bundles and explored the associated notions of connection and curvature. Building on this framework, we introduced the Yang–Mills action within the context of gauge theory and discussed its physical and mathematical significance.\n\n\n\nVideo(2) 2025-03-22\n\n\n\nNotes(2) 2025-03-22\n\n\n\n\nPrincipal Bundles: the Classical Case (Stephen Bruce Sontz)"
+  },
+  {
+    "objectID": "Seminars/2025-09-06.html",
+    "href": "Seminars/2025-09-06.html",
+    "title": "Sep 06, 2025",
+    "section": "",
+    "text": "Junchen Rong\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?\n\n\n\nIrrational CFTs in 1+1d with a discrete spectrum and no conserved currents other than the stress-tensor are expected to be generic, unsolvable by standard methods, and hard to construct explicitly. We introduce a lattice model that realizes a candidate for such a CFT as a conformal phase of matter without fine-tuning. The model is constructed by coupling \\(N\\geq2\\) golden anyon chains together, preserving \\(N\\) copies of the Fibonacci non-invertible symmetry. We use the MPS/DMRG approach to study this model numerically, which allows us to calculate the corresponding conformal data, obtaining hints of its irrationality. As a byproduct of our analysis, we provide an extensive list of rational CFTs with \\(1&lt;c&lt;2.1\\).\n\n\n\nVideo 2025-09-06\n\n\n\nNon-rational CFT from Coupled Anyon Chains\n\n\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?"
+  },
+  {
+    "objectID": "Seminars/2025-09-06.html#speaker",
+    "href": "Seminars/2025-09-06.html#speaker",
+    "title": "Sep 06, 2025",
+    "section": "",
+    "text": "Junchen Rong\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?\n\n\n\nIrrational CFTs in 1+1d with a discrete spectrum and no conserved currents other than the stress-tensor are expected to be generic, unsolvable by standard methods, and hard to construct explicitly. We introduce a lattice model that realizes a candidate for such a CFT as a conformal phase of matter without fine-tuning. The model is constructed by coupling \\(N\\geq2\\) golden anyon chains together, preserving \\(N\\) copies of the Fibonacci non-invertible symmetry. We use the MPS/DMRG approach to study this model numerically, which allows us to calculate the corresponding conformal data, obtaining hints of its irrationality. As a byproduct of our analysis, we provide an extensive list of rational CFTs with \\(1&lt;c&lt;2.1\\).\n\n\n\nVideo 2025-09-06\n\n\n\nNon-rational CFT from Coupled Anyon Chains\n\n\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?"
+  },
+  {
+    "objectID": "Seminars/2026-02-07.html",
+    "href": "Seminars/2026-02-07.html",
+    "title": "Feb 07, 2026",
+    "section": "",
+    "text": "Ruizhi Liu\n\n\nAnomalous Symmetries in Mixed-state Phases: a Perspective from Operator Algebras\n\n\n\nWe extend the notion of strong symmetry to infinite-volume quantum systems, where states need not be described by density operators. We establish several equivalent characterizations of strong symmetry—most notably in terms of local order parameters—and show their consistency with conventional finite-volume definitions. This framework allows a precise characterization of strong-to-weak spontaneous symmetry breaking using local operators. Finally, we introduce von Neumann symmetries, a natural generalization of strong symmetries that accommodates anti-unitary symmetries, and derive a Lieb–Schultz–Mattis type anomaly constraint for such symmetries in quantum spin chains. This talk is based on my joint work with Jinmin Yi and Dominic Else (to appear on arXiv).\n\n\n\n\nVideo 2026-02-07\n\n\n\n\n\nSlides 2026-02-07\n\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2026-02-07.html#speaker",
+    "href": "Seminars/2026-02-07.html#speaker",
+    "title": "Feb 07, 2026",
+    "section": "",
+    "text": "Ruizhi Liu\n\n\nAnomalous Symmetries in Mixed-state Phases: a Perspective from Operator Algebras\n\n\n\nWe extend the notion of strong symmetry to infinite-volume quantum systems, where states need not be described by density operators. We establish several equivalent characterizations of strong symmetry—most notably in terms of local order parameters—and show their consistency with conventional finite-volume definitions. This framework allows a precise characterization of strong-to-weak spontaneous symmetry breaking using local operators. Finally, we introduce von Neumann symmetries, a natural generalization of strong symmetries that accommodates anti-unitary symmetries, and derive a Lieb–Schultz–Mattis type anomaly constraint for such symmetries in quantum spin chains. This talk is based on my joint work with Jinmin Yi and Dominic Else (to appear on arXiv).\n\n\n\n\nVideo 2026-02-07\n\n\n\n\n\nSlides 2026-02-07\n\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2025-05-17.html",
+    "href": "Seminars/2025-05-17.html",
+    "title": "May 17, 2025",
+    "section": "",
+    "text": "Ran Luo\n\n\nSPT Construction\n\n\n\nWe began by introducing the Lieb-Robinson bound, which provides estimates on the correlations between local operators in lattice systems, thereby motivating the notion of a causal light cone on the lattice. We then defined quasi-local unitary operators and discussed their implementation complexity in terms of quantum circuits. Building on these concepts, we explored the definition of symmetry-protected topological (SPT) phases, characterized by whether each quantum gate respects the underlying symmetry. Finally, we examined the cluster chain model as a concrete example of an SPT phase, analyzed its decorated domain-wall structure, and connected it to projective representations, thereby establishing a classification scheme for bosonic SPT phases.\n\n\n\nVideo 2025-05-17\n\n\n\nNotes 2025-05-17\n\n\n\n\nLocal Unitary Transformation, Long-range Quantum Entanglement, Wave Function Renormalization, and Topological Order (Xie Chen, Zheng-Cheng Gu, and Xiao-Gang Wen)\nLocality in Quantum Systems (Matthew B. Hastings)\nQuantum Algorithm for Simulating Real Time Evolution of Lattice Hamiltonians (Jeongwan Haah, Matthew B. Hastings, Robin Kothari, Guang Hao Low)\nQuantum Phases of Matter (John McGreevy)"
+  },
+  {
+    "objectID": "Seminars/2025-05-17.html#speaker",
+    "href": "Seminars/2025-05-17.html#speaker",
+    "title": "May 17, 2025",
+    "section": "",
+    "text": "Ran Luo\n\n\nSPT Construction\n\n\n\nWe began by introducing the Lieb-Robinson bound, which provides estimates on the correlations between local operators in lattice systems, thereby motivating the notion of a causal light cone on the lattice. We then defined quasi-local unitary operators and discussed their implementation complexity in terms of quantum circuits. Building on these concepts, we explored the definition of symmetry-protected topological (SPT) phases, characterized by whether each quantum gate respects the underlying symmetry. Finally, we examined the cluster chain model as a concrete example of an SPT phase, analyzed its decorated domain-wall structure, and connected it to projective representations, thereby establishing a classification scheme for bosonic SPT phases.\n\n\n\nVideo 2025-05-17\n\n\n\nNotes 2025-05-17\n\n\n\n\nLocal Unitary Transformation, Long-range Quantum Entanglement, Wave Function Renormalization, and Topological Order (Xie Chen, Zheng-Cheng Gu, and Xiao-Gang Wen)\nLocality in Quantum Systems (Matthew B. Hastings)\nQuantum Algorithm for Simulating Real Time Evolution of Lattice Hamiltonians (Jeongwan Haah, Matthew B. Hastings, Robin Kothari, Guang Hao Low)\nQuantum Phases of Matter (John McGreevy)"
+  },
+  {
+    "objectID": "Seminars/2026-05-23.html",
+    "href": "Seminars/2026-05-23.html",
+    "title": "May 23, 2026",
+    "section": "",
+    "text": "Honghao Jing\n\n\nAn Introduction to Homological Mirror Symmetry\n\n\n\nThis talk will begin with an introduction to Fukaya categories and the homological mirror symmetry conjecture. We will then sketch the proof of HMS for elliptic curves, using it as a concrete example to illustrate the concepts introduced earlier. In the second part of the talk, we will discuss possible approaches to two broader questions: how SYZ implies HMS, and how one studies functoriality in mirror symmetry.\n\n\n\nVideo 2026-05-23\n\n\n\nNotes 2026-05-23\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2026-05-23.html#speaker",
+    "href": "Seminars/2026-05-23.html#speaker",
+    "title": "May 23, 2026",
+    "section": "",
+    "text": "Honghao Jing\n\n\nAn Introduction to Homological Mirror Symmetry\n\n\n\nThis talk will begin with an introduction to Fukaya categories and the homological mirror symmetry conjecture. We will then sketch the proof of HMS for elliptic curves, using it as a concrete example to illustrate the concepts introduced earlier. In the second part of the talk, we will discuss possible approaches to two broader questions: how SYZ implies HMS, and how one studies functoriality in mirror symmetry.\n\n\n\nVideo 2026-05-23\n\n\n\nNotes 2026-05-23\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2026-05-09.html",
+    "href": "Seminars/2026-05-09.html",
     "title": "May 09, 2026",
     "section": "",
-    "text": "Chen Wei\n\n\nIntroduction to higher algebra and higher category theory\n\n\n\nThis lecture introduces higher algebra and higher category theory, from monoidal categories to centralizers. We begin with monoidal and braided monoidal categories, then define algebraic structures in the two-category of ordinary categories. Using delooping, we construct higher monoidal categories and discuss condensations and separable algebras. Physical examples include anyons in topological orders, where braiding arises from particle exchange. We conclude with the notion of centralizers, unifying Drinfeld and Müger centers.\n\n\n\nVideo 2026-05-30\n\n\n\nNotes 2026-05-30\n\n\n\n\nHigher condensation theory (Liang Kong, Zhi-Hao Zhang, Jiaheng Zhao, Hao Zheng)"
+    "text": "Yiyi Wan\n\n\nAn Invitation to Topological Orders and Category Theory (5)\n\n\n\nFollowing our previous study of 1d domain walls, we continue by studying gapped 0d domain walls between 1d topological orders. We then introduce the notion of condensation completion. Finally, we explain how all gapped domain walls can be organized within fusion 2-categories.\n\n\n\nVideo 2026-05-09\n\n\n\n/\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
   },
   {
-    "objectID": "Seminars/2026-05-30.html#speaker",
-    "href": "Seminars/2026-05-30.html#speaker",
+    "objectID": "Seminars/2026-05-09.html#speaker",
+    "href": "Seminars/2026-05-09.html#speaker",
     "title": "May 09, 2026",
     "section": "",
-    "text": "Chen Wei\n\n\nIntroduction to higher algebra and higher category theory\n\n\n\nThis lecture introduces higher algebra and higher category theory, from monoidal categories to centralizers. We begin with monoidal and braided monoidal categories, then define algebraic structures in the two-category of ordinary categories. Using delooping, we construct higher monoidal categories and discuss condensations and separable algebras. Physical examples include anyons in topological orders, where braiding arises from particle exchange. We conclude with the notion of centralizers, unifying Drinfeld and Müger centers.\n\n\n\nVideo 2026-05-30\n\n\n\nNotes 2026-05-30\n\n\n\n\nHigher condensation theory (Liang Kong, Zhi-Hao Zhang, Jiaheng Zhao, Hao Zheng)"
+    "text": "Yiyi Wan\n\n\nAn Invitation to Topological Orders and Category Theory (5)\n\n\n\nFollowing our previous study of 1d domain walls, we continue by studying gapped 0d domain walls between 1d topological orders. We then introduce the notion of condensation completion. Finally, we explain how all gapped domain walls can be organized within fusion 2-categories.\n\n\n\nVideo 2026-05-09\n\n\n\n/\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
   },
   {
-    "objectID": "Seminars/2025-04-19(1).html",
-    "href": "Seminars/2025-04-19(1).html",
-    "title": "Apr 19, 2025",
+    "objectID": "Seminars/2025-04-12(2).html",
+    "href": "Seminars/2025-04-12(2).html",
+    "title": "Apr 12, 2025",
     "section": "",
-    "text": "Xianfeng Jiang\n\n\nChern-Weil Theorem\n\n\n\nWe began by reviewing the theory of de Rham cohomology and then introduced the notions of super vector spaces and super algebras. Building on the natural \\(\\mathbb{Z}_2\\)-grading of these structures, we extended the concept to vector bundles over manifolds, leading to the definitions of super vector bundles and super algebras of sections, along with their basic properties. We then generalized the classical notion of a connection on a vector bundle to the \\(\\mathbb{Z}_2\\)-graded setting via the Quillen superconnection. Within this framework, we presented and proved the Chern–Weil theorem for characteristic classes. Super vector bundles and their connections serve as a foundational tool in the study of the Atiyah–Singer Index Theorem.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n/"
+    "text": "Kaichen Yin\n\n\nReplica method\n\n\n\n/\n\n\n\nVideo 2025-04-12\n\n\n\n/\n\n\n\n\nIntroduction to Black Hole Thermodynamics (Edward Witten)\nSpin Glass Theory and Beyond (Marc Megard, Giorgio Parisi etc.)\nReplica Wormholes and the Black Hole Interior (Geoff Penington, Stephen H. Shenker, Douglas Stanford and Zhenbin Yang)"
   },
   {
-    "objectID": "Seminars/2025-04-19(1).html#speaker",
-    "href": "Seminars/2025-04-19(1).html#speaker",
-    "title": "Apr 19, 2025",
+    "objectID": "Seminars/2025-04-12(2).html#speaker",
+    "href": "Seminars/2025-04-12(2).html#speaker",
+    "title": "Apr 12, 2025",
     "section": "",
-    "text": "Xianfeng Jiang\n\n\nChern-Weil Theorem\n\n\n\nWe began by reviewing the theory of de Rham cohomology and then introduced the notions of super vector spaces and super algebras. Building on the natural \\(\\mathbb{Z}_2\\)-grading of these structures, we extended the concept to vector bundles over manifolds, leading to the definitions of super vector bundles and super algebras of sections, along with their basic properties. We then generalized the classical notion of a connection on a vector bundle to the \\(\\mathbb{Z}_2\\)-graded setting via the Quillen superconnection. Within this framework, we presented and proved the Chern–Weil theorem for characteristic classes. Super vector bundles and their connections serve as a foundational tool in the study of the Atiyah–Singer Index Theorem.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n/"
+    "text": "Kaichen Yin\n\n\nReplica method\n\n\n\n/\n\n\n\nVideo 2025-04-12\n\n\n\n/\n\n\n\n\nIntroduction to Black Hole Thermodynamics (Edward Witten)\nSpin Glass Theory and Beyond (Marc Megard, Giorgio Parisi etc.)\nReplica Wormholes and the Black Hole Interior (Geoff Penington, Stephen H. Shenker, Douglas Stanford and Zhenbin Yang)"
   },
   {
-    "objectID": "Seminars/2025-10-18.html",
-    "href": "Seminars/2025-10-18.html",
-    "title": "Oct 18, 2025",
+    "objectID": "Seminars/2026-10-15.html",
+    "href": "Seminars/2026-10-15.html",
+    "title": "Oct 15, 2026",
     "section": "",
-    "text": "Shang Liu\n\n\nAll’s Well that Ends Well: Endpoint Bootstrap for Conformal Line Defects\n\n\n\nA challenge in the study of conformal field theory (CFT) is to characterize the possible defects in specific bulk CFTs. Given the success of numerical bootstrap techniques applied to the characterization of bulk CFTs, it is desirable to develop similar tools to study conformal defects. In this work, we successfully demonstrate this possibility for endable conformal line defects. We achieve this by incorporating the endpoints of a conformal line defect into the numerical four-point bootstrap and exploit novel crossing symmetry relations that mix bulk and defect CFT data in a way that further possesses positivity, so that rigorous numerical bootstrap techniques are applicable. We implement this approach for the pinning field line defect of the3dIsing CFT, obtaining estimates of its defect CFT data that agree well with other recent estimates, particularly those obtained via the fuzzy sphere regularization. An interesting consequence of our bounds is nearly rigorous evidence that theZ2-symmetric defect exhibiting long range order obtained as a direct sum of two conjugate pinning field defects is unstable to domain wall proliferation.\n\n\n\nVideo 2025-10-18\n\n\n\nSlides 2025-10-18\n\n\n\n\nThe Beginning of the Endpoint Bootstrap for Conformal Line Defects (Ryan A. Lanzetta, Shang Liu, Max A. Metlitski)"
+    "text": "Yiyi Wan\n\n\nAlgebraic structure of 2d rational conformal field theory(2/x)\n\n\n\nThis talk introduces VOA modules, their grading structures, and the induced Virasoro action, followed by a discussion of irreducibility and rationality. Examples from Virasoro minimal models will illustrate these concepts. We will then construct contragredient modules and explain how their vertex operators arise geometrically from exchanging zero and infinity on the Riemann sphere, together with the corresponding changes of local coordinates.\n\n\n\nVideo 2026-10-15\n\n\n\nNotes 2026-10-15\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)\nRationality of Virasoro Vertex Operator Algebras (Weiqiang Wang)\nOn Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)\nIntroduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)"
   },
   {
-    "objectID": "Seminars/2025-10-18.html#speaker",
-    "href": "Seminars/2025-10-18.html#speaker",
-    "title": "Oct 18, 2025",
+    "objectID": "Seminars/2026-10-15.html#speaker",
+    "href": "Seminars/2026-10-15.html#speaker",
+    "title": "Oct 15, 2026",
     "section": "",
-    "text": "Shang Liu\n\n\nAll’s Well that Ends Well: Endpoint Bootstrap for Conformal Line Defects\n\n\n\nA challenge in the study of conformal field theory (CFT) is to characterize the possible defects in specific bulk CFTs. Given the success of numerical bootstrap techniques applied to the characterization of bulk CFTs, it is desirable to develop similar tools to study conformal defects. In this work, we successfully demonstrate this possibility for endable conformal line defects. We achieve this by incorporating the endpoints of a conformal line defect into the numerical four-point bootstrap and exploit novel crossing symmetry relations that mix bulk and defect CFT data in a way that further possesses positivity, so that rigorous numerical bootstrap techniques are applicable. We implement this approach for the pinning field line defect of the3dIsing CFT, obtaining estimates of its defect CFT data that agree well with other recent estimates, particularly those obtained via the fuzzy sphere regularization. An interesting consequence of our bounds is nearly rigorous evidence that theZ2-symmetric defect exhibiting long range order obtained as a direct sum of two conjugate pinning field defects is unstable to domain wall proliferation.\n\n\n\nVideo 2025-10-18\n\n\n\nSlides 2025-10-18\n\n\n\n\nThe Beginning of the Endpoint Bootstrap for Conformal Line Defects (Ryan A. Lanzetta, Shang Liu, Max A. Metlitski)"
-  },
-  {
-    "objectID": "Seminars/2025-09-13.html",
-    "href": "Seminars/2025-09-13.html",
-    "title": "Sep 13, 2025",
-    "section": "",
-    "text": "Yiyi Wan\n\n\nSpin Groups and Spinors\n\n\n\nIn this lecture, we first reviewed some important results from the previous section. Then we introduced the pin groups and spin groups. By working out some explicit computations, we found isomorphisms between \\(\\mathrm{Spin}(n)\\) and a few other groups for \\(n=1,2,3\\). By studying the relationship between \\(\\mathrm{Spin}(n)\\) and \\(\\mathrm{SO}(n)\\), we derived topological properties of \\(\\mathrm{Spin}(n)\\), in particular its connectedness. Finally, we studied representations of the spin group and identified their representation spaces, the spinor spaces.\n\n\n\nVideo 2025-09-13\n\n\n\n/\n\n\n\n\nSpin Geometry (Christian Bär)"
-  },
-  {
-    "objectID": "Seminars/2025-09-13.html#speaker",
-    "href": "Seminars/2025-09-13.html#speaker",
-    "title": "Sep 13, 2025",
-    "section": "",
-    "text": "Yiyi Wan\n\n\nSpin Groups and Spinors\n\n\n\nIn this lecture, we first reviewed some important results from the previous section. Then we introduced the pin groups and spin groups. By working out some explicit computations, we found isomorphisms between \\(\\mathrm{Spin}(n)\\) and a few other groups for \\(n=1,2,3\\). By studying the relationship between \\(\\mathrm{Spin}(n)\\) and \\(\\mathrm{SO}(n)\\), we derived topological properties of \\(\\mathrm{Spin}(n)\\), in particular its connectedness. Finally, we studied representations of the spin group and identified their representation spaces, the spinor spaces.\n\n\n\nVideo 2025-09-13\n\n\n\n/\n\n\n\n\nSpin Geometry (Christian Bär)"
-  },
-  {
-    "objectID": "Seminars/2025-05-06.html",
-    "href": "Seminars/2025-05-06.html",
-    "title": "May 06, 2025",
-    "section": "",
-    "text": "Yiming Teng\n\n\nWess-Zumino Condition\n\n\n\nWe began by discussing gauge anomalies in chiral gauge theories and introduced the Wess–Zumino consistency condition as a constraint on admissible anomalies. This condition was then reformulated using the BRST operator, providing a cohomological perspective. Next, we introduced the descent equations and constructed anomaly terms in even-dimensional spacetimes by descending from higher-dimensional Chern characters, ensuring compatibility with the Wess–Zumino condition. This led to the establishment of a deep connection between chiral fermion theories on even-dimensional boundaries and Chern–Simons theories in the bulk.\n\n\n\nVideo 2025-05-06\n\n\n\nNotes 2025-05-06\n\n\n\n\nThe Structure of Gauge and Gravitational Anomalies (Luis Álvarez-Gaumé, Paul H. Ginsparg)\nGeometry, Topology and Physics (Mikio Nakahara)"
-  },
-  {
-    "objectID": "Seminars/2025-05-06.html#speaker",
-    "href": "Seminars/2025-05-06.html#speaker",
-    "title": "May 06, 2025",
-    "section": "",
-    "text": "Yiming Teng\n\n\nWess-Zumino Condition\n\n\n\nWe began by discussing gauge anomalies in chiral gauge theories and introduced the Wess–Zumino consistency condition as a constraint on admissible anomalies. This condition was then reformulated using the BRST operator, providing a cohomological perspective. Next, we introduced the descent equations and constructed anomaly terms in even-dimensional spacetimes by descending from higher-dimensional Chern characters, ensuring compatibility with the Wess–Zumino condition. This led to the establishment of a deep connection between chiral fermion theories on even-dimensional boundaries and Chern–Simons theories in the bulk.\n\n\n\nVideo 2025-05-06\n\n\n\nNotes 2025-05-06\n\n\n\n\nThe Structure of Gauge and Gravitational Anomalies (Luis Álvarez-Gaumé, Paul H. Ginsparg)\nGeometry, Topology and Physics (Mikio Nakahara)"
-  },
-  {
-    "objectID": "Seminars/2025-07-12.html",
-    "href": "Seminars/2025-07-12.html",
-    "title": "Jul 12, 2025",
-    "section": "",
-    "text": "Xingyu Chen, Chen Wei\n\n\nWKB Method and Symplectic Geometry\n\n\n\nThis lecture first presents a clear physical image of the motivation behind the WKB approximation and its application methods from the perspective of perturbation of action, which is commonly used in physics. Later, based on the reference book “Lectures on the geometry of quantization”, we introduces symplectic manifolds—smooth manifolds equipped with a closed, nondegenerate 2-form—as the natural setting for Hamiltonian mechanics. Starting from linear symplectic geometry, we develop key concepts like Lagrangian subspaces and the canonical symplectic structure on cotangent bundles. These ideas provide a coordinate-free framework for classical dynamics and prepare the ground for geometric quantization.\n\n\n\nVideo 2025-07-12\n\n\n\n/\n\n\n\n\nLectures on the Geometry of Quantization (Sean Bates, Alan Weinstein)"
-  },
-  {
-    "objectID": "Seminars/2025-07-12.html#speaker",
-    "href": "Seminars/2025-07-12.html#speaker",
-    "title": "Jul 12, 2025",
-    "section": "",
-    "text": "Xingyu Chen, Chen Wei\n\n\nWKB Method and Symplectic Geometry\n\n\n\nThis lecture first presents a clear physical image of the motivation behind the WKB approximation and its application methods from the perspective of perturbation of action, which is commonly used in physics. Later, based on the reference book “Lectures on the geometry of quantization”, we introduces symplectic manifolds—smooth manifolds equipped with a closed, nondegenerate 2-form—as the natural setting for Hamiltonian mechanics. Starting from linear symplectic geometry, we develop key concepts like Lagrangian subspaces and the canonical symplectic structure on cotangent bundles. These ideas provide a coordinate-free framework for classical dynamics and prepare the ground for geometric quantization.\n\n\n\nVideo 2025-07-12\n\n\n\n/\n\n\n\n\nLectures on the Geometry of Quantization (Sean Bates, Alan Weinstein)"
-  },
-  {
-    "objectID": "Seminars/2025-12-27.html",
-    "href": "Seminars/2025-12-27.html",
-    "title": "Dec 27, 2025",
-    "section": "",
-    "text": "Chen Wei\n\n\nAn Introduction to Topological String Theory (1)\n\n\n\nWe discuss Marcos Mariño’s notes from the introduction up to Section 3.2, covering Calabi–Yau manifolds and the A-model, without yet discussing the physical motivations.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n/\n\n\n\n\nAn Introduction to Topological String Theory (Marcos Marĩno)"
-  },
-  {
-    "objectID": "Seminars/2025-12-27.html#speaker",
-    "href": "Seminars/2025-12-27.html#speaker",
-    "title": "Dec 27, 2025",
-    "section": "",
-    "text": "Chen Wei\n\n\nAn Introduction to Topological String Theory (1)\n\n\n\nWe discuss Marcos Mariño’s notes from the introduction up to Section 3.2, covering Calabi–Yau manifolds and the A-model, without yet discussing the physical motivations.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n/\n\n\n\n\nAn Introduction to Topological String Theory (Marcos Marĩno)"
-  },
-  {
-    "objectID": "Seminars/2026-02-28.html",
-    "href": "Seminars/2026-02-28.html",
-    "title": "Feb 28, 2026",
-    "section": "",
-    "text": "Du Pei\n\n\nOn Boundary Conditions and Phases of Quantum Field Theories (2)\n\n\n\nWe will continue the study of infrared massive phases via the homotopy type of the space of boundary conditions. This time, we will focus on a class of 2d TQFTs with time-reversal symmetry and describe the space of their boundary conditions as a KO-module. An interesting ingredient in the story is a Z_8-valued generalization of the Frobenius-Schur indicator.\n\n\n\n\nVideo 2026-02-28\n\n\n\n\n\nNotes 2026-02-28\n\n\n\n\n\nA new approach to (3+1)-dimensional TQFTs via topological modular forms (Sergei Gukov, Vyacheslav Krushkal, Lennart Meier, Du Pei)"
-  },
-  {
-    "objectID": "Seminars/2026-02-28.html#speaker",
-    "href": "Seminars/2026-02-28.html#speaker",
-    "title": "Feb 28, 2026",
-    "section": "",
-    "text": "Du Pei\n\n\nOn Boundary Conditions and Phases of Quantum Field Theories (2)\n\n\n\nWe will continue the study of infrared massive phases via the homotopy type of the space of boundary conditions. This time, we will focus on a class of 2d TQFTs with time-reversal symmetry and describe the space of their boundary conditions as a KO-module. An interesting ingredient in the story is a Z_8-valued generalization of the Frobenius-Schur indicator.\n\n\n\n\nVideo 2026-02-28\n\n\n\n\n\nNotes 2026-02-28\n\n\n\n\n\nA new approach to (3+1)-dimensional TQFTs via topological modular forms (Sergei Gukov, Vyacheslav Krushkal, Lennart Meier, Du Pei)"
-  },
-  {
-    "objectID": "Seminars/2026-02-14.html",
-    "href": "Seminars/2026-02-14.html",
-    "title": "Feb 14, 2026",
-    "section": "",
-    "text": "Linhao Li\n\n\nNon-Invertible Kennedy-Tasaki Transformation and Applications to Gapless-SPT\n\n\n\nIn this talk, I propose a way to define the Kennedy-Tasaki Transformation on a closed chain, by sacrificing unitarity. The operator realizing such a non-unitary transformation satisfies non-invertible Rep D8 fusion rule, and implements a generalized gauging of the Z_2×Z_2 global symmetry. By choosing free boundary on the open chain, this generalization will reduce to the original KT transformation. Besides, we further apply the KT transformation to systematically construct gapless symmetry protected topological phases. This construction reproduces the known examples of (intrinsically) gapless SPT where the non-trivial topological features come from the gapped sectors by means of decorated defect constructions. If time allows, I will also briefly talk about how this KT duality construct noninvertible gapped SPT and gapless SPTs.\n\n\n\n\nVideo 2026-02-14\n\n\n\n\n\nSlides 2026-02-14\n\n\n\n\n\nNon-Invertible Duality Transformation Between SPT and SSB Phases (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nIntrinsically/Purely Gapless-SPT from Non-Invertible Duality Transformations (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nNoninvertible Symmetry-Enriched Quantum Critical Point (Linhao Li, Rui-Zhen Huang, Weiguang Cao)"
-  },
-  {
-    "objectID": "Seminars/2026-02-14.html#speaker",
-    "href": "Seminars/2026-02-14.html#speaker",
-    "title": "Feb 14, 2026",
-    "section": "",
-    "text": "Linhao Li\n\n\nNon-Invertible Kennedy-Tasaki Transformation and Applications to Gapless-SPT\n\n\n\nIn this talk, I propose a way to define the Kennedy-Tasaki Transformation on a closed chain, by sacrificing unitarity. The operator realizing such a non-unitary transformation satisfies non-invertible Rep D8 fusion rule, and implements a generalized gauging of the Z_2×Z_2 global symmetry. By choosing free boundary on the open chain, this generalization will reduce to the original KT transformation. Besides, we further apply the KT transformation to systematically construct gapless symmetry protected topological phases. This construction reproduces the known examples of (intrinsically) gapless SPT where the non-trivial topological features come from the gapped sectors by means of decorated defect constructions. If time allows, I will also briefly talk about how this KT duality construct noninvertible gapped SPT and gapless SPTs.\n\n\n\n\nVideo 2026-02-14\n\n\n\n\n\nSlides 2026-02-14\n\n\n\n\n\nNon-Invertible Duality Transformation Between SPT and SSB Phases (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nIntrinsically/Purely Gapless-SPT from Non-Invertible Duality Transformations (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nNoninvertible Symmetry-Enriched Quantum Critical Point (Linhao Li, Rui-Zhen Huang, Weiguang Cao)"
-  },
-  {
-    "objectID": "Seminars/2025-09-01.html",
-    "href": "Seminars/2025-09-01.html",
-    "title": "Sep 01, 2025",
-    "section": "",
-    "text": "Xianfeng Jiang\n\n\nIntroduction to Clifford algebra\n\n\n\nThis talk is devoted to the basic algebraic ingredients of spin geometry: Clifford algebras and spin groups. Clifford algebras are naturally associated to vector spaces endowed with symmetric bilinear forms. The Clifford algebra of the n-dimensional Euclidean space contains the spin group \\(Spin(n)\\), which is the 2-fold cover of the special orthogonal group \\(SO(n)\\) for \\(n \\ge 3\\). We study the concept of Clifford algebras and highlight some of their important properties.\n\n\n\nVideo 2025-09-01\n\n\n\nNotes 2025-09-01\n\n\n\n\nSpin Geometry (Christian Bär)"
-  },
-  {
-    "objectID": "Seminars/2025-09-01.html#speaker",
-    "href": "Seminars/2025-09-01.html#speaker",
-    "title": "Sep 01, 2025",
-    "section": "",
-    "text": "Xianfeng Jiang\n\n\nIntroduction to Clifford algebra\n\n\n\nThis talk is devoted to the basic algebraic ingredients of spin geometry: Clifford algebras and spin groups. Clifford algebras are naturally associated to vector spaces endowed with symmetric bilinear forms. The Clifford algebra of the n-dimensional Euclidean space contains the spin group \\(Spin(n)\\), which is the 2-fold cover of the special orthogonal group \\(SO(n)\\) for \\(n \\ge 3\\). We study the concept of Clifford algebras and highlight some of their important properties.\n\n\n\nVideo 2025-09-01\n\n\n\nNotes 2025-09-01\n\n\n\n\nSpin Geometry (Christian Bär)"
+    "text": "Yiyi Wan\n\n\nAlgebraic structure of 2d rational conformal field theory(2/x)\n\n\n\nThis talk introduces VOA modules, their grading structures, and the induced Virasoro action, followed by a discussion of irreducibility and rationality. Examples from Virasoro minimal models will illustrate these concepts. We will then construct contragredient modules and explain how their vertex operators arise geometrically from exchanging zero and infinity on the Riemann sphere, together with the corresponding changes of local coordinates.\n\n\n\nVideo 2026-10-15\n\n\n\nNotes 2026-10-15\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)\nRationality of Virasoro Vertex Operator Algebras (Weiqiang Wang)\nOn Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)\nIntroduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)"
   },
   {
     "objectID": "Seminars/2025-04-12(1).html",
@@ -308,88 +322,102 @@
     "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (2)\n\n\n\nWe study quantum field theories which have quantum groups as global internal symmetries. We show that in such theories operators are generically non-local, and should be thought as living at the ends of topological lines. We describe the general constraints of the quantum group symmetry, given by Ward identities, that correlation functions of the theory should satisfy. We also show that generators of the symmetry can be represented by topological lines with some novel properties. We then discuss a particular example of \\(U_q(\\mathfrak{sl}_2)\\) symmetric CFT, which we solve using the bootstrap techniques and relying on the symmetry. We finally show strong evidence that for a special value of \\(q\\) a subsector of this theory reproduces the fermionic formulation of the Ising model. This suggests that a quantum group can act on local operators as well, however, it generically transforms them into non-local ones.\n\n\n\n\nVideo 2025-12-13\n\n\n\n\n\nNotes 2025-12-13\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)"
   },
   {
-    "objectID": "Seminars/2025-12-06.html",
-    "href": "Seminars/2025-12-06.html",
-    "title": "Dec 06, 2025",
+    "objectID": "Seminars/2026-10-22.html",
+    "href": "Seminars/2026-10-22.html",
+    "title": "Oct 22, 2026",
     "section": "",
-    "text": "Xianfeng Jiang\n\n\nCluster Algebras and Scattering Diagrams (1)\n\n\n\nThis lecture is an introductory guide to the theory of cluster algebras. We will focus on the basic notions, techniques, and key results concerning seeds, cluster patterns, and cluster algebras.\n\n\n\nVideo 2025-12-06 (Sorry, due to technical problems, only the audio was recorded.)\n\n\n\n/\n\n\n\n\nCluster Algebras and Scattering Diagrams, Part I. Basics in Cluster Algebras (Tomoki Nakanishi)\nCluster Algebras and Scattering Diagrams, Part II. Cluster Patterns and Scattering Diagrams"
+    "text": "Xingyu Chen\n\n\nAlgebraic structure of 2d rational conformal field theory(3/x)\n\n\n\nThis seminar introduces intertwining operators for vertex operator algebras, building on the VOA and module structures discussed in the previous seminars. We begin with an analogy to Lie algebra representation theory, which motivates the definition and Jacobi identity of intertwining operators. We then show how ordinary vertex operators and module actions arise as special cases, and derive the basic properties of intertwining operators, including commutator relations, Virasoro covariance, and conformal-weight constraints. Finally, we discuss fusion rules, skew-symmetry, adjoint intertwining operators, and their connection to contragredient modules and duality. If time permits, we will also discuss the motivation and construction of Virasoro minimal models.\n\n\n\nVideo 2026-10-22\n\n\n\nNotes 2026-10-22\n\n\n\n\nOn Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)\nIntroduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)"
   },
   {
-    "objectID": "Seminars/2025-12-06.html#speaker",
-    "href": "Seminars/2025-12-06.html#speaker",
-    "title": "Dec 06, 2025",
+    "objectID": "Seminars/2026-10-22.html#speaker",
+    "href": "Seminars/2026-10-22.html#speaker",
+    "title": "Oct 22, 2026",
     "section": "",
-    "text": "Xianfeng Jiang\n\n\nCluster Algebras and Scattering Diagrams (1)\n\n\n\nThis lecture is an introductory guide to the theory of cluster algebras. We will focus on the basic notions, techniques, and key results concerning seeds, cluster patterns, and cluster algebras.\n\n\n\nVideo 2025-12-06 (Sorry, due to technical problems, only the audio was recorded.)\n\n\n\n/\n\n\n\n\nCluster Algebras and Scattering Diagrams, Part I. Basics in Cluster Algebras (Tomoki Nakanishi)\nCluster Algebras and Scattering Diagrams, Part II. Cluster Patterns and Scattering Diagrams"
+    "text": "Xingyu Chen\n\n\nAlgebraic structure of 2d rational conformal field theory(3/x)\n\n\n\nThis seminar introduces intertwining operators for vertex operator algebras, building on the VOA and module structures discussed in the previous seminars. We begin with an analogy to Lie algebra representation theory, which motivates the definition and Jacobi identity of intertwining operators. We then show how ordinary vertex operators and module actions arise as special cases, and derive the basic properties of intertwining operators, including commutator relations, Virasoro covariance, and conformal-weight constraints. Finally, we discuss fusion rules, skew-symmetry, adjoint intertwining operators, and their connection to contragredient modules and duality. If time permits, we will also discuss the motivation and construction of Virasoro minimal models.\n\n\n\nVideo 2026-10-22\n\n\n\nNotes 2026-10-22\n\n\n\n\nOn Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)\nIntroduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)"
   },
   {
-    "objectID": "Seminars/2026-05-02.html",
-    "href": "Seminars/2026-05-02.html",
-    "title": "May 02, 2026",
+    "objectID": "Seminars/2026-05-16.html",
+    "href": "Seminars/2026-05-16.html",
+    "title": "May 16, 2026",
     "section": "",
-    "text": "Weixiao Lu\n\n\nTQFT and the Langlands Program: A Unified Perspective\n\n\n\nThis talk introduces the aspects of topological quantum field theory (TQFT) that arise in the Langlands program. We will begin with an overview of several facets of the Langlands conjectures, including the arithmetic and geometric Langlands programs, as well as their global and local forms. We will then explain how TQFT provides a natural framework for organizing these perspectives and offering a uniform conceptual picture. If time permits, we will also discuss how the relative Langlands conjecture can be understood as a boundary theory in this framework.\n\n\n\nVideo 2026-05-02\n\n\n\nNotes 2026-05-02\n\n\n\n/"
+    "text": "Honghao Jing\n\n\nMirror Symmetry Through Examples: SYZ, HMS, and Their Interface\n\n\n\nThis talk gives an introduction to the mathematical theory of mirror symmetry, organized around the relationship between the Strominger–Yau–Zaslow (SYZ) conjecture and Homological Mirror Symmetry (HMS). We begin with some minimal prerequisites from symplectic geometry and explain the geometric idea that mirror pairs arise by dualizing Lagrangian torus fibrations. We then give a gentle introduction to Fukaya categories and explain Homological Mirror Symmetry as the categorical consequence of this geometric picture. The exposition will be example-driven.\n\n\n\n\nVideo 2026-05-16\n\n\n\n\nNotes 2026-05-16\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-05-02.html#speaker",
-    "href": "Seminars/2026-05-02.html#speaker",
-    "title": "May 02, 2026",
+    "objectID": "Seminars/2026-05-16.html#speaker",
+    "href": "Seminars/2026-05-16.html#speaker",
+    "title": "May 16, 2026",
     "section": "",
-    "text": "Weixiao Lu\n\n\nTQFT and the Langlands Program: A Unified Perspective\n\n\n\nThis talk introduces the aspects of topological quantum field theory (TQFT) that arise in the Langlands program. We will begin with an overview of several facets of the Langlands conjectures, including the arithmetic and geometric Langlands programs, as well as their global and local forms. We will then explain how TQFT provides a natural framework for organizing these perspectives and offering a uniform conceptual picture. If time permits, we will also discuss how the relative Langlands conjecture can be understood as a boundary theory in this framework.\n\n\n\nVideo 2026-05-02\n\n\n\nNotes 2026-05-02\n\n\n\n/"
+    "text": "Honghao Jing\n\n\nMirror Symmetry Through Examples: SYZ, HMS, and Their Interface\n\n\n\nThis talk gives an introduction to the mathematical theory of mirror symmetry, organized around the relationship between the Strominger–Yau–Zaslow (SYZ) conjecture and Homological Mirror Symmetry (HMS). We begin with some minimal prerequisites from symplectic geometry and explain the geometric idea that mirror pairs arise by dualizing Lagrangian torus fibrations. We then give a gentle introduction to Fukaya categories and explain Homological Mirror Symmetry as the categorical consequence of this geometric picture. The exposition will be example-driven.\n\n\n\n\nVideo 2026-05-16\n\n\n\n\nNotes 2026-05-16\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2025-04-19(2).html",
-    "href": "Seminars/2025-04-19(2).html",
-    "title": "Apr 19, 2025",
+    "objectID": "Seminars/2026-02-21.html",
+    "href": "Seminars/2026-02-21.html",
+    "title": "Feb 21, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nCharacteristic Classes\n\n\n\nIn this lecture, we began with a brief review of how characteristic classes can be defined via invariant polynomials. We then introduced several common types of characteristic classes, including the Chern class, Todd class, Pontryagin class, and Euler class, highlighting their key properties. Following that, we presented the most general form of the Atiyah–Singer Index Theorem and explained its broad applications in physics. In particular, by introducing the \\(\\hat{A}-genus\\) (A-roof genus), we gained a deeper understanding of how the index theorem manifests in the case of the Dirac operator.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n\nGeometry, Topology and Physics (Mikio Nakahara)"
+    "text": "Langwen Hui\n\n\nAn Introduction to Topological Modular Forms\n\n\n\nThe spectrum TMF (topological modular forms) may be viewed as the “universal” elliptic cohomology theory, blending classical modular forms with information from the stable homotopy groups of spheres. In this talk, I will give a mathematical introduction to TMF, motivate its construction using ideas from chromatic homotopy theory, and discuss some of its computational aspects.\n\n\n\n\nVideo 2026-02-21\n\n\n\n\n\nNotes 2026-02-21\n\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2025-04-19(2).html#speaker",
-    "href": "Seminars/2025-04-19(2).html#speaker",
-    "title": "Apr 19, 2025",
+    "objectID": "Seminars/2026-02-21.html#speaker",
+    "href": "Seminars/2026-02-21.html#speaker",
+    "title": "Feb 21, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nCharacteristic Classes\n\n\n\nIn this lecture, we began with a brief review of how characteristic classes can be defined via invariant polynomials. We then introduced several common types of characteristic classes, including the Chern class, Todd class, Pontryagin class, and Euler class, highlighting their key properties. Following that, we presented the most general form of the Atiyah–Singer Index Theorem and explained its broad applications in physics. In particular, by introducing the \\(\\hat{A}-genus\\) (A-roof genus), we gained a deeper understanding of how the index theorem manifests in the case of the Dirac operator.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n\nGeometry, Topology and Physics (Mikio Nakahara)"
+    "text": "Langwen Hui\n\n\nAn Introduction to Topological Modular Forms\n\n\n\nThe spectrum TMF (topological modular forms) may be viewed as the “universal” elliptic cohomology theory, blending classical modular forms with information from the stable homotopy groups of spheres. In this talk, I will give a mathematical introduction to TMF, motivate its construction using ideas from chromatic homotopy theory, and discuss some of its computational aspects.\n\n\n\n\nVideo 2026-02-21\n\n\n\n\n\nNotes 2026-02-21\n\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2025-03-22(1).html",
-    "href": "Seminars/2025-03-22(1).html",
-    "title": "Mar 22, 2025",
+    "objectID": "Seminars/2025-09-20.html",
+    "href": "Seminars/2025-09-20.html",
+    "title": "Sep 20, 2025",
     "section": "",
-    "text": "Yiming Teng\n\n\nBasic Concepts of Higher-form Symmetries\n\n\n\nStarting from the Ward identity, we rephrased several well-known results using differential forms and topological operators. This reformulation helped highlight the key structural features required for generalizing to higher-form symmetries.\n\n\n\nVideo(1) 2025-03-22\n\n\n\nNotes(1) 2025-03-22\n\n\n\n\n杂七杂八的凝聚态理论(滕一鸣)\nLecture Notes on Generalized Symmetries and Applications (Ran Luo, Qingrui Wang, Yinan Wang)"
+    "text": "Zechen Bian\n\n\nHigher Gauge Theory and Group Cohomology\n\n\n\nIn this lecture, we will introduce higher gauge theory from the perspective of group cohomology. We begin with a short review of the categorical language that underlies modern approaches to gauge theory. Building on this, we will explain the construction of group cohomology, then we will describe how the group cohomology can be used to build topological gauge theories in the sense of Dijkgraaf–Witten. References include the works of Dijkgraaf–Witten and Freed–Hopkins–Lurie–Teleman.\n\n\n\nVideo 2025-09-20\n\n\n\nNotes 2025-09-20\n\n\n\n\nTopological Gauge Theories and Group Cohomology (Robbert Dijkgraaf, Edward Witten)\nTopological Quantum Field Theories from Compact Lie Groups (Daniel S. Freed, Michael J. Hopkins, Jacob Lurie, Constantin Teleman)"
   },
   {
-    "objectID": "Seminars/2025-03-22(1).html#speaker",
-    "href": "Seminars/2025-03-22(1).html#speaker",
-    "title": "Mar 22, 2025",
+    "objectID": "Seminars/2025-09-20.html#speaker",
+    "href": "Seminars/2025-09-20.html#speaker",
+    "title": "Sep 20, 2025",
     "section": "",
-    "text": "Yiming Teng\n\n\nBasic Concepts of Higher-form Symmetries\n\n\n\nStarting from the Ward identity, we rephrased several well-known results using differential forms and topological operators. This reformulation helped highlight the key structural features required for generalizing to higher-form symmetries.\n\n\n\nVideo(1) 2025-03-22\n\n\n\nNotes(1) 2025-03-22\n\n\n\n\n杂七杂八的凝聚态理论(滕一鸣)\nLecture Notes on Generalized Symmetries and Applications (Ran Luo, Qingrui Wang, Yinan Wang)"
+    "text": "Zechen Bian\n\n\nHigher Gauge Theory and Group Cohomology\n\n\n\nIn this lecture, we will introduce higher gauge theory from the perspective of group cohomology. We begin with a short review of the categorical language that underlies modern approaches to gauge theory. Building on this, we will explain the construction of group cohomology, then we will describe how the group cohomology can be used to build topological gauge theories in the sense of Dijkgraaf–Witten. References include the works of Dijkgraaf–Witten and Freed–Hopkins–Lurie–Teleman.\n\n\n\nVideo 2025-09-20\n\n\n\nNotes 2025-09-20\n\n\n\n\nTopological Gauge Theories and Group Cohomology (Robbert Dijkgraaf, Edward Witten)\nTopological Quantum Field Theories from Compact Lie Groups (Daniel S. Freed, Michael J. Hopkins, Jacob Lurie, Constantin Teleman)"
   },
   {
-    "objectID": "Seminars/2026-03-07.html",
-    "href": "Seminars/2026-03-07.html",
-    "title": "Mar 07, 2026",
+    "objectID": "Seminars/2026-10-08.html",
+    "href": "Seminars/2026-10-08.html",
+    "title": "Oct 08, 2026",
     "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-course on Non-Archimedean Geometry (1)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry. Familiarity with classical algebraic geometry is recommended.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\n\nNotes 2026-03-07\n\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
+    "text": "Chenxi Zeng\n\n\nAlgebraic structure of 2d rational conformal field theory(1/x)\n\n\n\nWe will introduce the definition of a VOA, with particular emphasis on the Jacobi identity and the geometric interpretation of the operator product expansion (OPE).\n\n\n\nVideo 2026-10-08\n\n\n\nNotes 2026-10-08\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)"
   },
   {
-    "objectID": "Seminars/2026-03-07.html#speaker",
-    "href": "Seminars/2026-03-07.html#speaker",
-    "title": "Mar 07, 2026",
+    "objectID": "Seminars/2026-10-08.html#speaker",
+    "href": "Seminars/2026-10-08.html#speaker",
+    "title": "Oct 08, 2026",
     "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-course on Non-Archimedean Geometry (1)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry. Familiarity with classical algebraic geometry is recommended.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\n\nNotes 2026-03-07\n\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
+    "text": "Chenxi Zeng\n\n\nAlgebraic structure of 2d rational conformal field theory(1/x)\n\n\n\nWe will introduce the definition of a VOA, with particular emphasis on the Jacobi identity and the geometric interpretation of the operator product expansion (OPE).\n\n\n\nVideo 2026-10-08\n\n\n\nNotes 2026-10-08\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)"
   },
   {
-    "objectID": "Seminars/2026-01-17.html",
-    "href": "Seminars/2026-01-17.html",
-    "title": "Jan 17, 2026",
+    "objectID": "Seminars/2026-01-03.html",
+    "href": "Seminars/2026-01-03.html",
+    "title": "Jan 03, 2026",
     "section": "",
-    "text": "Liang Kong\n\n\nReturning to the Beauty of Mathematical Structure and the Depth of Natural Philosophy\n\n\n\nThe world is not lacking in technical talks. There are already more than enough of them on YouTube. Instead, I would like to give a talk with no technical details, focusing on ideas rather than calculations. The talk will be interactive and aimed in particular at young people who are still early in their journey into mathematical physics. I would like to discuss several pressing questions that concern every practitioner of mathematical physics, such as how to choose one’s research direction. To seriously address such questions, it is not enough to have a deep understanding of oneself; one must also develop a deep understanding of the era we live in—its defining characteristics, its challenges, and its opportunities.\n\n\n\n\nVideo 2026-01-17\n\n\n\n\n\nNotes 2026-01-17\n\n\n\n\n/"
+    "text": "Yan Luo\n\n\nRenormalized Volume and Weil-Petersson Teichmüller Theory\n\n\n\nIn this talk, we introduce the renormalized volume of hyperbolic 3-manifolds and its relation to Teichmüller theory. We first briefly introduce the concept of Teichmüller and universal Teichmüller spaces, and their Weil-Petersson metric structure. Then we talk about the definitions of renormalized volume of certain manifolds in convex co-compact and universal cases. Finally, we discuss the relations between the previous two parts, namely, the renormalized volume provides a Kähler potential for the Weil Petersson metric.\n\n\n\n\nVideo 2026-01-03\n\n\n\n\n\nNotes 2026-01-03\n\n\n\n\n\nThe Weil-Petersson Metric and the Renormalized Volume of Hyperbolic 3-Manifolds (Kirill Krasnov, Jean-Marc Schlenker)\nWeil-Petersson Metric on the Universal Teichmuller Space I: Curvature Properties and Chern Forms (Leon A. Takhtajan, Lee-Peng Teo)\nUniversal Liouville Action as a Renormalized Volume and its Gradient Flow (Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete and Yilin Wang)"
   },
   {
-    "objectID": "Seminars/2026-01-17.html#speaker",
-    "href": "Seminars/2026-01-17.html#speaker",
-    "title": "Jan 17, 2026",
+    "objectID": "Seminars/2026-01-03.html#speaker",
+    "href": "Seminars/2026-01-03.html#speaker",
+    "title": "Jan 03, 2026",
     "section": "",
-    "text": "Liang Kong\n\n\nReturning to the Beauty of Mathematical Structure and the Depth of Natural Philosophy\n\n\n\nThe world is not lacking in technical talks. There are already more than enough of them on YouTube. Instead, I would like to give a talk with no technical details, focusing on ideas rather than calculations. The talk will be interactive and aimed in particular at young people who are still early in their journey into mathematical physics. I would like to discuss several pressing questions that concern every practitioner of mathematical physics, such as how to choose one’s research direction. To seriously address such questions, it is not enough to have a deep understanding of oneself; one must also develop a deep understanding of the era we live in—its defining characteristics, its challenges, and its opportunities.\n\n\n\n\nVideo 2026-01-17\n\n\n\n\n\nNotes 2026-01-17\n\n\n\n\n/"
+    "text": "Yan Luo\n\n\nRenormalized Volume and Weil-Petersson Teichmüller Theory\n\n\n\nIn this talk, we introduce the renormalized volume of hyperbolic 3-manifolds and its relation to Teichmüller theory. We first briefly introduce the concept of Teichmüller and universal Teichmüller spaces, and their Weil-Petersson metric structure. Then we talk about the definitions of renormalized volume of certain manifolds in convex co-compact and universal cases. Finally, we discuss the relations between the previous two parts, namely, the renormalized volume provides a Kähler potential for the Weil Petersson metric.\n\n\n\n\nVideo 2026-01-03\n\n\n\n\n\nNotes 2026-01-03\n\n\n\n\n\nThe Weil-Petersson Metric and the Renormalized Volume of Hyperbolic 3-Manifolds (Kirill Krasnov, Jean-Marc Schlenker)\nWeil-Petersson Metric on the Universal Teichmuller Space I: Curvature Properties and Chern Forms (Leon A. Takhtajan, Lee-Peng Teo)\nUniversal Liouville Action as a Renormalized Volume and its Gradient Flow (Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete and Yilin Wang)"
+  },
+  {
+    "objectID": "Seminars/2026-11-12.html",
+    "href": "Seminars/2026-11-12.html",
+    "title": "Nov 12, 2026",
+    "section": "",
+    "text": "Xingyu Chen\n\n\nAnyon condensation and tensor categories\n\n\n\nAnyon condensation provides a framework for understanding transitions between two-dimensional topological phases. It describes how the condensation of certain anyons changes the vacuum structure of a topological phase and reorganizes its excitations, fusion rules, and braiding properties.\nIn this seminar, we will explore the mathematical description of this process in terms of condensable algebras and their module categories. This framework allows us to understand how excitations are identified, how new fusion structures emerge, and how confinement determines the surviving bulk excitations. The toric code will serve as a concrete example illustrating the relation between the original topological order and the resulting condensed phase. If time permits, we may also discuss non-Abelian anyon condensation, using the doubled-Ising theory to illustrate additional features such as the splitting of excitations.\n\n\n\nVideo 2026-11-12\n\n\n\nNotes 2026-11-12\n\n\n\n\nAnyon condensation and tensor categories (Liang Kong)"
+  },
+  {
+    "objectID": "Seminars/2026-11-12.html#speaker",
+    "href": "Seminars/2026-11-12.html#speaker",
+    "title": "Nov 12, 2026",
+    "section": "",
+    "text": "Xingyu Chen\n\n\nAnyon condensation and tensor categories\n\n\n\nAnyon condensation provides a framework for understanding transitions between two-dimensional topological phases. It describes how the condensation of certain anyons changes the vacuum structure of a topological phase and reorganizes its excitations, fusion rules, and braiding properties.\nIn this seminar, we will explore the mathematical description of this process in terms of condensable algebras and their module categories. This framework allows us to understand how excitations are identified, how new fusion structures emerge, and how confinement determines the surviving bulk excitations. The toric code will serve as a concrete example illustrating the relation between the original topological order and the resulting condensed phase. If time permits, we may also discuss non-Abelian anyon condensation, using the doubled-Ising theory to illustrate additional features such as the splitting of excitations.\n\n\n\nVideo 2026-11-12\n\n\n\nNotes 2026-11-12\n\n\n\n\nAnyon condensation and tensor categories (Liang Kong)"
   },
   {
     "objectID": "Seminars/2025-04-05.html",
@@ -480,14 +508,14 @@
     "href": "index.html",
     "title": "Math-Physics Paris",
     "section": "",
-    "text": "The Math-Physics Paris discussion group focuses on symmetries in modern physics, exploring their fundamental roles and recent developments across high energy physics, condensed matter physics, and mathematical physics."
+    "text": "Hearts driven by physics, minds shaped by mathematics. We are a community of students and researchers brought together by a shared curiosity about nature and the mathematical structures through which we understand it."
   },
   {
     "objectID": "index.html#organization",
     "href": "index.html#organization",
     "title": "Math-Physics Paris",
     "section": "Organization",
-    "text": "Organization\nWe have two types of meetings:\n\nirregular project meetings,\nregular seminar meetings.\n\n\nProject Meetings\nThese are scheduled irregularly, depending on the availability of the professors and students involved in the project.\n\n\nSeminar Meetings\nThe purpose is to provide a shared reading space for students working on projects and to invite researchers from related fields to broaden perspectives. These two types of meetings will therefore alternate.\n\nTime\n14:00 Paris/08:00 New York/20:00 Beijing on Saturdays\n(The time may be adjusted to accommodate speakers’ availability.)\n\n\nVenue:\n\nENS Math Department — Salle R3\nIMJ-PRG Jussieu — 15-16-413\n\n(The exact room may vary by week and will be announced via email.)\n\n\nZoom Link\nDistributed via email."
+    "text": "Organization\nWe have two types of meetings:\n\nirregular project meetings,\nregular seminar meetings.\n\n\nProject Meetings\nThese are scheduled irregularly, depending on the availability of the professors and students involved in the project.\n\n\nSeminar Meetings\nThe purpose is to provide a shared reading space for students working on projects and to invite researchers from related fields to broaden perspectives. These two types of meetings will therefore alternate.\n\nTime\n14:00 Paris/08:00 New York/21:00 Beijing on Thursdays\n(The time may be adjusted to accommodate speakers’ availability.)\n\n\nVenue:\n\nENS Math Department — Salle R3\nIMJ-PRG Jussieu — 15-16-413\n\n(The exact room may vary by week and will be announced via email.)\n\n\nZoom Link\nDistributed via email."
   },
   {
     "objectID": "Projects/2025-08-09.html",
@@ -1092,74 +1120,88 @@
     "text": "Yiyi Wan\n\n\nAn Introduction to Rational Conformal Field Theory\n\n\n\nIn this talk, we will give an introductory overview of Rational Conformal Field Theory (RCFT) and discuss the vertex operator algebra (VOA) approach. The goal is to prepare for Chenxi’s presentation next week on the paper by Kong and Zheng (arXiv:1705.01087).\n\n\n\nVideo 2026-06-20\n\n\n\n/\n\n\n\n\nBoundary-bulk relation in topological orders (Liang Kong, Xiao-Gang Wen, Hao Zheng)\nGapless edges of 2d topological orders and enriched monoidal categories (Liang Kong, Hao Zheng)"
   },
   {
-    "objectID": "Seminars/2026-01-03.html",
-    "href": "Seminars/2026-01-03.html",
-    "title": "Jan 03, 2026",
+    "objectID": "Seminars/2026-01-17.html",
+    "href": "Seminars/2026-01-17.html",
+    "title": "Jan 17, 2026",
     "section": "",
-    "text": "Yan Luo\n\n\nRenormalized Volume and Weil-Petersson Teichmüller Theory\n\n\n\nIn this talk, we introduce the renormalized volume of hyperbolic 3-manifolds and its relation to Teichmüller theory. We first briefly introduce the concept of Teichmüller and universal Teichmüller spaces, and their Weil-Petersson metric structure. Then we talk about the definitions of renormalized volume of certain manifolds in convex co-compact and universal cases. Finally, we discuss the relations between the previous two parts, namely, the renormalized volume provides a Kähler potential for the Weil Petersson metric.\n\n\n\n\nVideo 2026-01-03\n\n\n\n\n\nNotes 2026-01-03\n\n\n\n\n\nThe Weil-Petersson Metric and the Renormalized Volume of Hyperbolic 3-Manifolds (Kirill Krasnov, Jean-Marc Schlenker)\nWeil-Petersson Metric on the Universal Teichmuller Space I: Curvature Properties and Chern Forms (Leon A. Takhtajan, Lee-Peng Teo)\nUniversal Liouville Action as a Renormalized Volume and its Gradient Flow (Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete and Yilin Wang)"
+    "text": "Liang Kong\n\n\nReturning to the Beauty of Mathematical Structure and the Depth of Natural Philosophy\n\n\n\nThe world is not lacking in technical talks. There are already more than enough of them on YouTube. Instead, I would like to give a talk with no technical details, focusing on ideas rather than calculations. The talk will be interactive and aimed in particular at young people who are still early in their journey into mathematical physics. I would like to discuss several pressing questions that concern every practitioner of mathematical physics, such as how to choose one’s research direction. To seriously address such questions, it is not enough to have a deep understanding of oneself; one must also develop a deep understanding of the era we live in—its defining characteristics, its challenges, and its opportunities.\n\n\n\n\nVideo 2026-01-17\n\n\n\n\n\nNotes 2026-01-17\n\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-01-03.html#speaker",
-    "href": "Seminars/2026-01-03.html#speaker",
-    "title": "Jan 03, 2026",
+    "objectID": "Seminars/2026-01-17.html#speaker",
+    "href": "Seminars/2026-01-17.html#speaker",
+    "title": "Jan 17, 2026",
     "section": "",
-    "text": "Yan Luo\n\n\nRenormalized Volume and Weil-Petersson Teichmüller Theory\n\n\n\nIn this talk, we introduce the renormalized volume of hyperbolic 3-manifolds and its relation to Teichmüller theory. We first briefly introduce the concept of Teichmüller and universal Teichmüller spaces, and their Weil-Petersson metric structure. Then we talk about the definitions of renormalized volume of certain manifolds in convex co-compact and universal cases. Finally, we discuss the relations between the previous two parts, namely, the renormalized volume provides a Kähler potential for the Weil Petersson metric.\n\n\n\n\nVideo 2026-01-03\n\n\n\n\n\nNotes 2026-01-03\n\n\n\n\n\nThe Weil-Petersson Metric and the Renormalized Volume of Hyperbolic 3-Manifolds (Kirill Krasnov, Jean-Marc Schlenker)\nWeil-Petersson Metric on the Universal Teichmuller Space I: Curvature Properties and Chern Forms (Leon A. Takhtajan, Lee-Peng Teo)\nUniversal Liouville Action as a Renormalized Volume and its Gradient Flow (Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete and Yilin Wang)"
+    "text": "Liang Kong\n\n\nReturning to the Beauty of Mathematical Structure and the Depth of Natural Philosophy\n\n\n\nThe world is not lacking in technical talks. There are already more than enough of them on YouTube. Instead, I would like to give a talk with no technical details, focusing on ideas rather than calculations. The talk will be interactive and aimed in particular at young people who are still early in their journey into mathematical physics. I would like to discuss several pressing questions that concern every practitioner of mathematical physics, such as how to choose one’s research direction. To seriously address such questions, it is not enough to have a deep understanding of oneself; one must also develop a deep understanding of the era we live in—its defining characteristics, its challenges, and its opportunities.\n\n\n\n\nVideo 2026-01-17\n\n\n\n\n\nNotes 2026-01-17\n\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-10-08.html",
-    "href": "Seminars/2026-10-08.html",
-    "title": "Oct 08, 2026",
+    "objectID": "Seminars/2026-03-07.html",
+    "href": "Seminars/2026-03-07.html",
+    "title": "Mar 07, 2026",
     "section": "",
-    "text": "Chenxi Zeng\n\n\nAlgebraic structure of 2d rational conformal field theory(1/x)\n\n\n\nWe will introduce the definition of a VOA, with particular emphasis on the Jacobi identity and the geometric interpretation of the operator product expansion (OPE).\n\n\n\nVideo 2026-10-08\n\n\n\nNotes 2026-10-08\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)"
+    "text": "Shaowu Zhang\n\n\nA Mini-course on Non-Archimedean Geometry (1)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry. Familiarity with classical algebraic geometry is recommended.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\n\nNotes 2026-03-07\n\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
   },
   {
-    "objectID": "Seminars/2026-10-08.html#speaker",
-    "href": "Seminars/2026-10-08.html#speaker",
-    "title": "Oct 08, 2026",
+    "objectID": "Seminars/2026-03-07.html#speaker",
+    "href": "Seminars/2026-03-07.html#speaker",
+    "title": "Mar 07, 2026",
     "section": "",
-    "text": "Chenxi Zeng\n\n\nAlgebraic structure of 2d rational conformal field theory(1/x)\n\n\n\nWe will introduce the definition of a VOA, with particular emphasis on the Jacobi identity and the geometric interpretation of the operator product expansion (OPE).\n\n\n\nVideo 2026-10-08\n\n\n\nNotes 2026-10-08\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)"
+    "text": "Shaowu Zhang\n\n\nA Mini-course on Non-Archimedean Geometry (1)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry. Familiarity with classical algebraic geometry is recommended.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\n\nNotes 2026-03-07\n\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
   },
   {
-    "objectID": "Seminars/2025-09-20.html",
-    "href": "Seminars/2025-09-20.html",
-    "title": "Sep 20, 2025",
+    "objectID": "Seminars/2025-03-22(1).html",
+    "href": "Seminars/2025-03-22(1).html",
+    "title": "Mar 22, 2025",
     "section": "",
-    "text": "Zechen Bian\n\n\nHigher Gauge Theory and Group Cohomology\n\n\n\nIn this lecture, we will introduce higher gauge theory from the perspective of group cohomology. We begin with a short review of the categorical language that underlies modern approaches to gauge theory. Building on this, we will explain the construction of group cohomology, then we will describe how the group cohomology can be used to build topological gauge theories in the sense of Dijkgraaf–Witten. References include the works of Dijkgraaf–Witten and Freed–Hopkins–Lurie–Teleman.\n\n\n\nVideo 2025-09-20\n\n\n\nNotes 2025-09-20\n\n\n\n\nTopological Gauge Theories and Group Cohomology (Robbert Dijkgraaf, Edward Witten)\nTopological Quantum Field Theories from Compact Lie Groups (Daniel S. Freed, Michael J. Hopkins, Jacob Lurie, Constantin Teleman)"
+    "text": "Yiming Teng\n\n\nBasic Concepts of Higher-form Symmetries\n\n\n\nStarting from the Ward identity, we rephrased several well-known results using differential forms and topological operators. This reformulation helped highlight the key structural features required for generalizing to higher-form symmetries.\n\n\n\nVideo(1) 2025-03-22\n\n\n\nNotes(1) 2025-03-22\n\n\n\n\n杂七杂八的凝聚态理论(滕一鸣)\nLecture Notes on Generalized Symmetries and Applications (Ran Luo, Qingrui Wang, Yinan Wang)"
   },
   {
-    "objectID": "Seminars/2025-09-20.html#speaker",
-    "href": "Seminars/2025-09-20.html#speaker",
-    "title": "Sep 20, 2025",
+    "objectID": "Seminars/2025-03-22(1).html#speaker",
+    "href": "Seminars/2025-03-22(1).html#speaker",
+    "title": "Mar 22, 2025",
     "section": "",
-    "text": "Zechen Bian\n\n\nHigher Gauge Theory and Group Cohomology\n\n\n\nIn this lecture, we will introduce higher gauge theory from the perspective of group cohomology. We begin with a short review of the categorical language that underlies modern approaches to gauge theory. Building on this, we will explain the construction of group cohomology, then we will describe how the group cohomology can be used to build topological gauge theories in the sense of Dijkgraaf–Witten. References include the works of Dijkgraaf–Witten and Freed–Hopkins–Lurie–Teleman.\n\n\n\nVideo 2025-09-20\n\n\n\nNotes 2025-09-20\n\n\n\n\nTopological Gauge Theories and Group Cohomology (Robbert Dijkgraaf, Edward Witten)\nTopological Quantum Field Theories from Compact Lie Groups (Daniel S. Freed, Michael J. Hopkins, Jacob Lurie, Constantin Teleman)"
+    "text": "Yiming Teng\n\n\nBasic Concepts of Higher-form Symmetries\n\n\n\nStarting from the Ward identity, we rephrased several well-known results using differential forms and topological operators. This reformulation helped highlight the key structural features required for generalizing to higher-form symmetries.\n\n\n\nVideo(1) 2025-03-22\n\n\n\nNotes(1) 2025-03-22\n\n\n\n\n杂七杂八的凝聚态理论(滕一鸣)\nLecture Notes on Generalized Symmetries and Applications (Ran Luo, Qingrui Wang, Yinan Wang)"
   },
   {
-    "objectID": "Seminars/2026-02-21.html",
-    "href": "Seminars/2026-02-21.html",
-    "title": "Feb 21, 2026",
+    "objectID": "Seminars/2025-04-19(2).html",
+    "href": "Seminars/2025-04-19(2).html",
+    "title": "Apr 19, 2025",
     "section": "",
-    "text": "Langwen Hui\n\n\nAn Introduction to Topological Modular Forms\n\n\n\nThe spectrum TMF (topological modular forms) may be viewed as the “universal” elliptic cohomology theory, blending classical modular forms with information from the stable homotopy groups of spheres. In this talk, I will give a mathematical introduction to TMF, motivate its construction using ideas from chromatic homotopy theory, and discuss some of its computational aspects.\n\n\n\n\nVideo 2026-02-21\n\n\n\n\n\nNotes 2026-02-21\n\n\n\n\n/"
+    "text": "Yiyi Wan\n\n\nCharacteristic Classes\n\n\n\nIn this lecture, we began with a brief review of how characteristic classes can be defined via invariant polynomials. We then introduced several common types of characteristic classes, including the Chern class, Todd class, Pontryagin class, and Euler class, highlighting their key properties. Following that, we presented the most general form of the Atiyah–Singer Index Theorem and explained its broad applications in physics. In particular, by introducing the \\(\\hat{A}-genus\\) (A-roof genus), we gained a deeper understanding of how the index theorem manifests in the case of the Dirac operator.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n\nGeometry, Topology and Physics (Mikio Nakahara)"
   },
   {
-    "objectID": "Seminars/2026-02-21.html#speaker",
-    "href": "Seminars/2026-02-21.html#speaker",
-    "title": "Feb 21, 2026",
+    "objectID": "Seminars/2025-04-19(2).html#speaker",
+    "href": "Seminars/2025-04-19(2).html#speaker",
+    "title": "Apr 19, 2025",
     "section": "",
-    "text": "Langwen Hui\n\n\nAn Introduction to Topological Modular Forms\n\n\n\nThe spectrum TMF (topological modular forms) may be viewed as the “universal” elliptic cohomology theory, blending classical modular forms with information from the stable homotopy groups of spheres. In this talk, I will give a mathematical introduction to TMF, motivate its construction using ideas from chromatic homotopy theory, and discuss some of its computational aspects.\n\n\n\n\nVideo 2026-02-21\n\n\n\n\n\nNotes 2026-02-21\n\n\n\n\n/"
+    "text": "Yiyi Wan\n\n\nCharacteristic Classes\n\n\n\nIn this lecture, we began with a brief review of how characteristic classes can be defined via invariant polynomials. We then introduced several common types of characteristic classes, including the Chern class, Todd class, Pontryagin class, and Euler class, highlighting their key properties. Following that, we presented the most general form of the Atiyah–Singer Index Theorem and explained its broad applications in physics. In particular, by introducing the \\(\\hat{A}-genus\\) (A-roof genus), we gained a deeper understanding of how the index theorem manifests in the case of the Dirac operator.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n\nGeometry, Topology and Physics (Mikio Nakahara)"
   },
   {
-    "objectID": "Seminars/2026-05-16.html",
-    "href": "Seminars/2026-05-16.html",
-    "title": "May 16, 2026",
+    "objectID": "Seminars/2026-05-02.html",
+    "href": "Seminars/2026-05-02.html",
+    "title": "May 02, 2026",
     "section": "",
-    "text": "Honghao Jing\n\n\nMirror Symmetry Through Examples: SYZ, HMS, and Their Interface\n\n\n\nThis talk gives an introduction to the mathematical theory of mirror symmetry, organized around the relationship between the Strominger–Yau–Zaslow (SYZ) conjecture and Homological Mirror Symmetry (HMS). We begin with some minimal prerequisites from symplectic geometry and explain the geometric idea that mirror pairs arise by dualizing Lagrangian torus fibrations. We then give a gentle introduction to Fukaya categories and explain Homological Mirror Symmetry as the categorical consequence of this geometric picture. The exposition will be example-driven.\n\n\n\n\nVideo 2026-05-16\n\n\n\n\nNotes 2026-05-16\n\n\n\n/"
+    "text": "Weixiao Lu\n\n\nTQFT and the Langlands Program: A Unified Perspective\n\n\n\nThis talk introduces the aspects of topological quantum field theory (TQFT) that arise in the Langlands program. We will begin with an overview of several facets of the Langlands conjectures, including the arithmetic and geometric Langlands programs, as well as their global and local forms. We will then explain how TQFT provides a natural framework for organizing these perspectives and offering a uniform conceptual picture. If time permits, we will also discuss how the relative Langlands conjecture can be understood as a boundary theory in this framework.\n\n\n\nVideo 2026-05-02\n\n\n\nNotes 2026-05-02\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-05-16.html#speaker",
-    "href": "Seminars/2026-05-16.html#speaker",
-    "title": "May 16, 2026",
+    "objectID": "Seminars/2026-05-02.html#speaker",
+    "href": "Seminars/2026-05-02.html#speaker",
+    "title": "May 02, 2026",
     "section": "",
-    "text": "Honghao Jing\n\n\nMirror Symmetry Through Examples: SYZ, HMS, and Their Interface\n\n\n\nThis talk gives an introduction to the mathematical theory of mirror symmetry, organized around the relationship between the Strominger–Yau–Zaslow (SYZ) conjecture and Homological Mirror Symmetry (HMS). We begin with some minimal prerequisites from symplectic geometry and explain the geometric idea that mirror pairs arise by dualizing Lagrangian torus fibrations. We then give a gentle introduction to Fukaya categories and explain Homological Mirror Symmetry as the categorical consequence of this geometric picture. The exposition will be example-driven.\n\n\n\n\nVideo 2026-05-16\n\n\n\n\nNotes 2026-05-16\n\n\n\n/"
+    "text": "Weixiao Lu\n\n\nTQFT and the Langlands Program: A Unified Perspective\n\n\n\nThis talk introduces the aspects of topological quantum field theory (TQFT) that arise in the Langlands program. We will begin with an overview of several facets of the Langlands conjectures, including the arithmetic and geometric Langlands programs, as well as their global and local forms. We will then explain how TQFT provides a natural framework for organizing these perspectives and offering a uniform conceptual picture. If time permits, we will also discuss how the relative Langlands conjecture can be understood as a boundary theory in this framework.\n\n\n\nVideo 2026-05-02\n\n\n\nNotes 2026-05-02\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2025-12-06.html",
+    "href": "Seminars/2025-12-06.html",
+    "title": "Dec 06, 2025",
+    "section": "",
+    "text": "Xianfeng Jiang\n\n\nCluster Algebras and Scattering Diagrams (1)\n\n\n\nThis lecture is an introductory guide to the theory of cluster algebras. We will focus on the basic notions, techniques, and key results concerning seeds, cluster patterns, and cluster algebras.\n\n\n\nVideo 2025-12-06 (Sorry, due to technical problems, only the audio was recorded.)\n\n\n\n/\n\n\n\n\nCluster Algebras and Scattering Diagrams, Part I. Basics in Cluster Algebras (Tomoki Nakanishi)\nCluster Algebras and Scattering Diagrams, Part II. Cluster Patterns and Scattering Diagrams"
+  },
+  {
+    "objectID": "Seminars/2025-12-06.html#speaker",
+    "href": "Seminars/2025-12-06.html#speaker",
+    "title": "Dec 06, 2025",
+    "section": "",
+    "text": "Xianfeng Jiang\n\n\nCluster Algebras and Scattering Diagrams (1)\n\n\n\nThis lecture is an introductory guide to the theory of cluster algebras. We will focus on the basic notions, techniques, and key results concerning seeds, cluster patterns, and cluster algebras.\n\n\n\nVideo 2025-12-06 (Sorry, due to technical problems, only the audio was recorded.)\n\n\n\n/\n\n\n\n\nCluster Algebras and Scattering Diagrams, Part I. Basics in Cluster Algebras (Tomoki Nakanishi)\nCluster Algebras and Scattering Diagrams, Part II. Cluster Patterns and Scattering Diagrams"
   },
   {
     "objectID": "Seminars/2025-07-26.html",
@@ -1194,7 +1236,7 @@
     "href": "Seminars/seminars.html",
     "title": "Seminars",
     "section": "",
-    "text": "Oct 15, 2026: Algebraic structure of 2d rational conformal field theory(2/x)\nOct 08, 2026: Algebraic structure of 2d rational conformal field theory(1/x)\nJun 27, 2026: Gapless edges of 2d topological orders and enriched monoidal categories\nJun 20, 2026: An Introduction to Rational Conformal Field Theory\nJun 06, 2026: Boundary-bulk relation in topological orders\nMay 30, 2026: Introduction to higher algebra and higher category theory\nMay 23, 2026: An Introduction to Homological Mirror Symmetry\nMay 16, 2026: Mirror Symmetry Through Examples: SYZ, HMS, and Their Interface\nMay 09, 2026: An Invitation to Topological Orders and Category Theory (5)\nMay 02, 2026: TQFT and the Langlands Program: A Unified Perspective\nApr 25, 2026: A Mini-Course on Non-Archimedean Geometry (4)\nApr 25, 2026: An Invitation to Topological Orders and Category Theory (4)\nApr 11, 2026: An Invitation to Topological Orders and Category Theory (3)\nApr 04, 2026: A Mini-Course on Non-Archimedean Geometry (3)\nMar 28, 2026: An Invitation to Topological Orders and Category Theory (2)\nMar 21, 2026: A Mini-Course on Non-Archimedean Geometry (2)\nMar 21, 2026: An Invitation to Topological Orders and Category Theory (1)\nMar 07, 2026: A Mini-course on Non-Archimedean Geometry (1)\nFeb 28, 2026: On Boundary Conditions and Phases of Quantum Field Theories (2)\nFeb 21, 2026: An Introduction to Topological Modular Forms\nFeb 14, 2026: Non-Invertible Kennedy-Tasaki Transformation and Applications to Gapless-SPT\nFeb 07, 2026: Anomalous Symmetries in Mixed-state Phases: a Perspective from Operator Algebras\nJan 31, 2026: Symmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension\nJan 24, 2026: Some Spectral Theory Problems in Condensed Matter Physics\nJan 17, 2026: Returning to the Beauty of Mathematical Structure and the Depth of Natural Philosophy\nJan 11, 2026: An Introduction to Topological String Theory (2): Topological Sigma Model and Topological String\nJan 10, 2026: On Boundary Conditions and Phases of Quantum Field Theories (1)\nJan 03, 2026: Renormalized Volume and Weil-Petersson Teichmüller Theory\nDec 27, 2025: An Introduction to Topological String Theory (1)\nDec 20, 2025: Quantum Groups as Global Symmetries (3)\nDec 13, 2025: Quantum Groups as Global Symmetries (2)\nDec 06, 2025: Cluster Algebras and Scattering Diagrams (1)\nNov 29, 2025: Quantum Groups as Global Symmetries (1)\nNov 15, 2025: Non-invertible Symmetries and SPT on Lattice\nNov 08, 2025: Spin Geometry (7) — Heat Kernel Proof of the Atiyah–Singer Index Theorem\nNov 01, 2025: An Introduction to Studying 3D CFTs on the Fuzzy Sphere\nOct 25, 2025: Anomaly from Moving Defects for Continuous Symmetries\nOct 18, 2025: All’s Well that Ends Well: Endpoint Bootstrap for Conformal Line Defects\nOct 11, 2025: Spin Geometry (6) — Heat Equation and Heat Kernel\nSep 27, 2025: Spin Geometry (5) — Spin Structure\nSep 20, 2025: Higher Gauge Theory and Group Cohomology\nSep 13, 2025: Spin Geometry (4) — Spin Groups and Spinors\nSep 06, 2025: Irrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?\nSep 01, 2025: Spin Geometry (3) — Introduction to Clifford Algebra\nAug 23, 2025: Construction of Liouville Conformal Field Theory\nAug 16, 2025: Spin Geometry (2) — The Analysis of Dirac-type Operators\nAug 09, 2025: Introduction to 2d Conformal Field Theory\nAug 02, 2025: Spin Geometry (1) — Differential Operators on Manifolds\nJul 26, 2025: Geometric Quantization (3) — A Complete Geometric Characterization of Quantizability\nJul 20, 2025: Geometric Quantization (2) — Quantizable Condition and Maslov Technique\nJul 12, 2025: Geometric Quantization (1) — WKB Method and Symplectic Geometry\nJun 15, 2025: TQFT (15) — Non-invertible Symmetries in 4d\nJun 07, 2025: TQFT (14) — Brief Introduction to SymTFT\nMay 24, 2025: TQFT (13) — Instanton\n\nMay 17, 2025: TQFT (12) — SPT Construction\n\nMay 10, 2025: TQFT (11) — Topological K-theory\n\nMay 06, 2025: TQFT (10) — Wess-Zumino Condition\n\nApr 19, 2025: TQFT (9) — Characteristic Classes\nApr 19, 2025: TQFT (8) — Chern-Weil Theorem\nApr 12, 2025: TQFT (7) — Replica Method\nApr 12, 2025: TQFT (6) — Homology Theory\nApr 05, 2025: TQFT (5) — ’t Hooft Anomaly\n\nMar 29, 2025: TQFT (4) — Chiral Anomaly\nMar 22, 2025: TQFT (3) — Yang-Mills Theory\nMar 22, 2025: TQFT (2) — Basic Concepts of Higher-form Symmetries\nMar 15, 2025: TQFT (1) — Axiomatic Construction of TQFT"
+    "text": "Nov 19, 2026: Algebraic structure of 2d rational conformal field theory (5/x)\nNov 12, 2026: Anyon condensation and tensor categories\nOct 29, 2026: Algebraic structure of 2d rational conformal field theory(4/x)\nOct 22, 2026: Algebraic structure of 2d rational conformal field theory(3/x)\nOct 15, 2026: Algebraic structure of 2d rational conformal field theory(2/x)\nOct 08, 2026: Algebraic structure of 2d rational conformal field theory(1/x)\nJun 27, 2026: Gapless edges of 2d topological orders and enriched monoidal categories\nJun 20, 2026: An Introduction to Rational Conformal Field Theory\nJun 06, 2026: Boundary-bulk relation in topological orders\nMay 30, 2026: Introduction to higher algebra and higher category theory\nMay 23, 2026: An Introduction to Homological Mirror Symmetry\nMay 16, 2026: Mirror Symmetry Through Examples: SYZ, HMS, and Their Interface\nMay 09, 2026: An Invitation to Topological Orders and Category Theory (5)\nMay 02, 2026: TQFT and the Langlands Program: A Unified Perspective\nApr 25, 2026: A Mini-Course on Non-Archimedean Geometry (4)\nApr 25, 2026: An Invitation to Topological Orders and Category Theory (4)\nApr 11, 2026: An Invitation to Topological Orders and Category Theory (3)\nApr 04, 2026: A Mini-Course on Non-Archimedean Geometry (3)\nMar 28, 2026: An Invitation to Topological Orders and Category Theory (2)\nMar 21, 2026: A Mini-Course on Non-Archimedean Geometry (2)\nMar 21, 2026: An Invitation to Topological Orders and Category Theory (1)\nMar 07, 2026: A Mini-course on Non-Archimedean Geometry (1)\nFeb 28, 2026: On Boundary Conditions and Phases of Quantum Field Theories (2)\nFeb 21, 2026: An Introduction to Topological Modular Forms\nFeb 14, 2026: Non-Invertible Kennedy-Tasaki Transformation and Applications to Gapless-SPT\nFeb 07, 2026: Anomalous Symmetries in Mixed-state Phases: a Perspective from Operator Algebras\nJan 31, 2026: Symmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension\nJan 24, 2026: Some Spectral Theory Problems in Condensed Matter Physics\nJan 17, 2026: Returning to the Beauty of Mathematical Structure and the Depth of Natural Philosophy\nJan 11, 2026: An Introduction to Topological String Theory (2): Topological Sigma Model and Topological String\nJan 10, 2026: On Boundary Conditions and Phases of Quantum Field Theories (1)\nJan 03, 2026: Renormalized Volume and Weil-Petersson Teichmüller Theory\nDec 27, 2025: An Introduction to Topological String Theory (1)\nDec 20, 2025: Quantum Groups as Global Symmetries (3)\nDec 13, 2025: Quantum Groups as Global Symmetries (2)\nDec 06, 2025: Cluster Algebras and Scattering Diagrams (1)\nNov 29, 2025: Quantum Groups as Global Symmetries (1)\nNov 15, 2025: Non-invertible Symmetries and SPT on Lattice\nNov 08, 2025: Spin Geometry (7) — Heat Kernel Proof of the Atiyah–Singer Index Theorem\nNov 01, 2025: An Introduction to Studying 3D CFTs on the Fuzzy Sphere\nOct 25, 2025: Anomaly from Moving Defects for Continuous Symmetries\nOct 18, 2025: All’s Well that Ends Well: Endpoint Bootstrap for Conformal Line Defects\nOct 11, 2025: Spin Geometry (6) — Heat Equation and Heat Kernel\nSep 27, 2025: Spin Geometry (5) — Spin Structure\nSep 20, 2025: Higher Gauge Theory and Group Cohomology\nSep 13, 2025: Spin Geometry (4) — Spin Groups and Spinors\nSep 06, 2025: Irrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?\nSep 01, 2025: Spin Geometry (3) — Introduction to Clifford Algebra\nAug 23, 2025: Construction of Liouville Conformal Field Theory\nAug 16, 2025: Spin Geometry (2) — The Analysis of Dirac-type Operators\nAug 09, 2025: Introduction to 2d Conformal Field Theory\nAug 02, 2025: Spin Geometry (1) — Differential Operators on Manifolds\nJul 26, 2025: Geometric Quantization (3) — A Complete Geometric Characterization of Quantizability\nJul 20, 2025: Geometric Quantization (2) — Quantizable Condition and Maslov Technique\nJul 12, 2025: Geometric Quantization (1) — WKB Method and Symplectic Geometry\nJun 15, 2025: TQFT (15) — Non-invertible Symmetries in 4d\nJun 07, 2025: TQFT (14) — Brief Introduction to SymTFT\nMay 24, 2025: TQFT (13) — Instanton\n\nMay 17, 2025: TQFT (12) — SPT Construction\n\nMay 10, 2025: TQFT (11) — Topological K-theory\n\nMay 06, 2025: TQFT (10) — Wess-Zumino Condition\n\nApr 19, 2025: TQFT (9) — Characteristic Classes\nApr 19, 2025: TQFT (8) — Chern-Weil Theorem\nApr 12, 2025: TQFT (7) — Replica Method\nApr 12, 2025: TQFT (6) — Homology Theory\nApr 05, 2025: TQFT (5) — ’t Hooft Anomaly\n\nMar 29, 2025: TQFT (4) — Chiral Anomaly\nMar 22, 2025: TQFT (3) — Yang-Mills Theory\nMar 22, 2025: TQFT (2) — Basic Concepts of Higher-form Symmetries\nMar 15, 2025: TQFT (1) — Axiomatic Construction of TQFT"
   },
   {
     "objectID": "Seminars/2025-07-20.html",
@@ -1211,256 +1253,270 @@
     "text": "Yiyi Wan\n\n\nQuantizable Condition and Maslov Technique\n\n\n\nIn this lecture, we built upon the symplectic geometry discussed last time to examine the quantization condition for projectable Lagrangian submanifolds. Then, for general Lagrangian submanifolds, we introduced the prequantum \\(\\mathbb{T}_{\\hbar}\\) bundle and established the geometric condition under which such submanifolds are prequantizable. To determine whether a prequantizable Lagrangian submanifold is further quantizable, we employed the Maslov technique. As an example, we provided the exact Maslov quantization condition in the case where the Lagrangian submanifold is a circle. More general cases will be discussed in future sessions.\n\n\n\nVideo 2025-07-20\n\n\n\nNotes 2025-07-20\n\n\n\n\nLectures on the Geometry of Quantization (Sean Bates, Alan Weinstein)"
   },
   {
-    "objectID": "Seminars/2026-10-15.html",
-    "href": "Seminars/2026-10-15.html",
-    "title": "Oct 15, 2026",
+    "objectID": "Seminars/2026-10-29.html",
+    "href": "Seminars/2026-10-29.html",
+    "title": "Oct 29, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nAlgebraic structure of 2d rational conformal field theory(2/x)\n\n\n\nThis talk introduces VOA modules, their grading structures, and the induced Virasoro action, followed by a discussion of irreducibility and rationality. Examples from Virasoro minimal models will illustrate these concepts. We will then construct contragredient modules and explain how their vertex operators arise geometrically from exchanging zero and infinity on the Riemann sphere, together with the corresponding changes of local coordinates.\n\n\n\nVideo 2026-10-08\n\n\n\nNotes 2026-10-08\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)"
+    "text": "Chenxi Zeng\n\n\nAlgebraic structure of 2d rational conformal field theory(4/x)\n\n\n\nUnder suitable conditions, Yizhi Huang proved that the category of modules of a vertex operator algebra admits a natural structure of modular tensor category. In this seminar, we will outline the main constructions and ideas underlying this result, including the roles of intertwining operators, the Verlinde formula, and the modular transformation matrix. Given the complexity of the theory, we will focus on the overall proof strategy and the meaning of the key structures, rather than verify every categorical axiom in detail.\n\n\n\nVideo 2026-10-29\n\n\n\nNotes 2026-10-29\n\n\n\n\nOn Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)\nIntroduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)"
   },
   {
-    "objectID": "Seminars/2026-10-15.html#speaker",
-    "href": "Seminars/2026-10-15.html#speaker",
-    "title": "Oct 15, 2026",
+    "objectID": "Seminars/2026-10-29.html#speaker",
+    "href": "Seminars/2026-10-29.html#speaker",
+    "title": "Oct 29, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nAlgebraic structure of 2d rational conformal field theory(2/x)\n\n\n\nThis talk introduces VOA modules, their grading structures, and the induced Virasoro action, followed by a discussion of irreducibility and rationality. Examples from Virasoro minimal models will illustrate these concepts. We will then construct contragredient modules and explain how their vertex operators arise geometrically from exchanging zero and infinity on the Riemann sphere, together with the corresponding changes of local coordinates.\n\n\n\nVideo 2026-10-08\n\n\n\nNotes 2026-10-08\n\n\n\n\nLectures on Vertex Operator Algebras and Conformal Blocks (Bin Gui)\nConformal field theory and a new geometry (Liang Kong)"
+    "text": "Chenxi Zeng\n\n\nAlgebraic structure of 2d rational conformal field theory(4/x)\n\n\n\nUnder suitable conditions, Yizhi Huang proved that the category of modules of a vertex operator algebra admits a natural structure of modular tensor category. In this seminar, we will outline the main constructions and ideas underlying this result, including the roles of intertwining operators, the Verlinde formula, and the modular transformation matrix. Given the complexity of the theory, we will focus on the overall proof strategy and the meaning of the key structures, rather than verify every categorical axiom in detail.\n\n\n\nVideo 2026-10-29\n\n\n\nNotes 2026-10-29\n\n\n\n\nOn Axiomatic Approaches to Vertex Operator Algebras and Modules (Igor B. Frenkel, Yi-Zhi Huang etc.)\nIntroduction to Vertex Operator Algebras and Their Representations (James Lepowsky, Haisheng Li)"
   },
   {
-    "objectID": "Seminars/2025-04-12(2).html",
-    "href": "Seminars/2025-04-12(2).html",
-    "title": "Apr 12, 2025",
+    "objectID": "Seminars/2025-09-01.html",
+    "href": "Seminars/2025-09-01.html",
+    "title": "Sep 01, 2025",
     "section": "",
-    "text": "Kaichen Yin\n\n\nReplica method\n\n\n\n/\n\n\n\nVideo 2025-04-12\n\n\n\n/\n\n\n\n\nIntroduction to Black Hole Thermodynamics (Edward Witten)\nSpin Glass Theory and Beyond (Marc Megard, Giorgio Parisi etc.)\nReplica Wormholes and the Black Hole Interior (Geoff Penington, Stephen H. Shenker, Douglas Stanford and Zhenbin Yang)"
+    "text": "Xianfeng Jiang\n\n\nIntroduction to Clifford algebra\n\n\n\nThis talk is devoted to the basic algebraic ingredients of spin geometry: Clifford algebras and spin groups. Clifford algebras are naturally associated to vector spaces endowed with symmetric bilinear forms. The Clifford algebra of the n-dimensional Euclidean space contains the spin group \\(Spin(n)\\), which is the 2-fold cover of the special orthogonal group \\(SO(n)\\) for \\(n \\ge 3\\). We study the concept of Clifford algebras and highlight some of their important properties.\n\n\n\nVideo 2025-09-01\n\n\n\nNotes 2025-09-01\n\n\n\n\nSpin Geometry (Christian Bär)"
   },
   {
-    "objectID": "Seminars/2025-04-12(2).html#speaker",
-    "href": "Seminars/2025-04-12(2).html#speaker",
-    "title": "Apr 12, 2025",
+    "objectID": "Seminars/2025-09-01.html#speaker",
+    "href": "Seminars/2025-09-01.html#speaker",
+    "title": "Sep 01, 2025",
     "section": "",
-    "text": "Kaichen Yin\n\n\nReplica method\n\n\n\n/\n\n\n\nVideo 2025-04-12\n\n\n\n/\n\n\n\n\nIntroduction to Black Hole Thermodynamics (Edward Witten)\nSpin Glass Theory and Beyond (Marc Megard, Giorgio Parisi etc.)\nReplica Wormholes and the Black Hole Interior (Geoff Penington, Stephen H. Shenker, Douglas Stanford and Zhenbin Yang)"
+    "text": "Xianfeng Jiang\n\n\nIntroduction to Clifford algebra\n\n\n\nThis talk is devoted to the basic algebraic ingredients of spin geometry: Clifford algebras and spin groups. Clifford algebras are naturally associated to vector spaces endowed with symmetric bilinear forms. The Clifford algebra of the n-dimensional Euclidean space contains the spin group \\(Spin(n)\\), which is the 2-fold cover of the special orthogonal group \\(SO(n)\\) for \\(n \\ge 3\\). We study the concept of Clifford algebras and highlight some of their important properties.\n\n\n\nVideo 2025-09-01\n\n\n\nNotes 2025-09-01\n\n\n\n\nSpin Geometry (Christian Bär)"
   },
   {
-    "objectID": "Seminars/2026-05-09.html",
-    "href": "Seminars/2026-05-09.html",
+    "objectID": "Seminars/2026-02-14.html",
+    "href": "Seminars/2026-02-14.html",
+    "title": "Feb 14, 2026",
+    "section": "",
+    "text": "Linhao Li\n\n\nNon-Invertible Kennedy-Tasaki Transformation and Applications to Gapless-SPT\n\n\n\nIn this talk, I propose a way to define the Kennedy-Tasaki Transformation on a closed chain, by sacrificing unitarity. The operator realizing such a non-unitary transformation satisfies non-invertible Rep D8 fusion rule, and implements a generalized gauging of the Z_2×Z_2 global symmetry. By choosing free boundary on the open chain, this generalization will reduce to the original KT transformation. Besides, we further apply the KT transformation to systematically construct gapless symmetry protected topological phases. This construction reproduces the known examples of (intrinsically) gapless SPT where the non-trivial topological features come from the gapped sectors by means of decorated defect constructions. If time allows, I will also briefly talk about how this KT duality construct noninvertible gapped SPT and gapless SPTs.\n\n\n\n\nVideo 2026-02-14\n\n\n\n\n\nSlides 2026-02-14\n\n\n\n\n\nNon-Invertible Duality Transformation Between SPT and SSB Phases (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nIntrinsically/Purely Gapless-SPT from Non-Invertible Duality Transformations (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nNoninvertible Symmetry-Enriched Quantum Critical Point (Linhao Li, Rui-Zhen Huang, Weiguang Cao)"
+  },
+  {
+    "objectID": "Seminars/2026-02-14.html#speaker",
+    "href": "Seminars/2026-02-14.html#speaker",
+    "title": "Feb 14, 2026",
+    "section": "",
+    "text": "Linhao Li\n\n\nNon-Invertible Kennedy-Tasaki Transformation and Applications to Gapless-SPT\n\n\n\nIn this talk, I propose a way to define the Kennedy-Tasaki Transformation on a closed chain, by sacrificing unitarity. The operator realizing such a non-unitary transformation satisfies non-invertible Rep D8 fusion rule, and implements a generalized gauging of the Z_2×Z_2 global symmetry. By choosing free boundary on the open chain, this generalization will reduce to the original KT transformation. Besides, we further apply the KT transformation to systematically construct gapless symmetry protected topological phases. This construction reproduces the known examples of (intrinsically) gapless SPT where the non-trivial topological features come from the gapped sectors by means of decorated defect constructions. If time allows, I will also briefly talk about how this KT duality construct noninvertible gapped SPT and gapless SPTs.\n\n\n\n\nVideo 2026-02-14\n\n\n\n\n\nSlides 2026-02-14\n\n\n\n\n\nNon-Invertible Duality Transformation Between SPT and SSB Phases (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nIntrinsically/Purely Gapless-SPT from Non-Invertible Duality Transformations (Linhao Li, Masaki Oshikawa, Yunqin Zheng)\nNoninvertible Symmetry-Enriched Quantum Critical Point (Linhao Li, Rui-Zhen Huang, Weiguang Cao)"
+  },
+  {
+    "objectID": "Seminars/2026-02-28.html",
+    "href": "Seminars/2026-02-28.html",
+    "title": "Feb 28, 2026",
+    "section": "",
+    "text": "Du Pei\n\n\nOn Boundary Conditions and Phases of Quantum Field Theories (2)\n\n\n\nWe will continue the study of infrared massive phases via the homotopy type of the space of boundary conditions. This time, we will focus on a class of 2d TQFTs with time-reversal symmetry and describe the space of their boundary conditions as a KO-module. An interesting ingredient in the story is a Z_8-valued generalization of the Frobenius-Schur indicator.\n\n\n\n\nVideo 2026-02-28\n\n\n\n\n\nNotes 2026-02-28\n\n\n\n\n\nA new approach to (3+1)-dimensional TQFTs via topological modular forms (Sergei Gukov, Vyacheslav Krushkal, Lennart Meier, Du Pei)"
+  },
+  {
+    "objectID": "Seminars/2026-02-28.html#speaker",
+    "href": "Seminars/2026-02-28.html#speaker",
+    "title": "Feb 28, 2026",
+    "section": "",
+    "text": "Du Pei\n\n\nOn Boundary Conditions and Phases of Quantum Field Theories (2)\n\n\n\nWe will continue the study of infrared massive phases via the homotopy type of the space of boundary conditions. This time, we will focus on a class of 2d TQFTs with time-reversal symmetry and describe the space of their boundary conditions as a KO-module. An interesting ingredient in the story is a Z_8-valued generalization of the Frobenius-Schur indicator.\n\n\n\n\nVideo 2026-02-28\n\n\n\n\n\nNotes 2026-02-28\n\n\n\n\n\nA new approach to (3+1)-dimensional TQFTs via topological modular forms (Sergei Gukov, Vyacheslav Krushkal, Lennart Meier, Du Pei)"
+  },
+  {
+    "objectID": "Seminars/2025-12-27.html",
+    "href": "Seminars/2025-12-27.html",
+    "title": "Dec 27, 2025",
+    "section": "",
+    "text": "Chen Wei\n\n\nAn Introduction to Topological String Theory (1)\n\n\n\nWe discuss Marcos Mariño’s notes from the introduction up to Section 3.2, covering Calabi–Yau manifolds and the A-model, without yet discussing the physical motivations.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n/\n\n\n\n\nAn Introduction to Topological String Theory (Marcos Marĩno)"
+  },
+  {
+    "objectID": "Seminars/2025-12-27.html#speaker",
+    "href": "Seminars/2025-12-27.html#speaker",
+    "title": "Dec 27, 2025",
+    "section": "",
+    "text": "Chen Wei\n\n\nAn Introduction to Topological String Theory (1)\n\n\n\nWe discuss Marcos Mariño’s notes from the introduction up to Section 3.2, covering Calabi–Yau manifolds and the A-model, without yet discussing the physical motivations.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n/\n\n\n\n\nAn Introduction to Topological String Theory (Marcos Marĩno)"
+  },
+  {
+    "objectID": "Seminars/2025-07-12.html",
+    "href": "Seminars/2025-07-12.html",
+    "title": "Jul 12, 2025",
+    "section": "",
+    "text": "Xingyu Chen, Chen Wei\n\n\nWKB Method and Symplectic Geometry\n\n\n\nThis lecture first presents a clear physical image of the motivation behind the WKB approximation and its application methods from the perspective of perturbation of action, which is commonly used in physics. Later, based on the reference book “Lectures on the geometry of quantization”, we introduces symplectic manifolds—smooth manifolds equipped with a closed, nondegenerate 2-form—as the natural setting for Hamiltonian mechanics. Starting from linear symplectic geometry, we develop key concepts like Lagrangian subspaces and the canonical symplectic structure on cotangent bundles. These ideas provide a coordinate-free framework for classical dynamics and prepare the ground for geometric quantization.\n\n\n\nVideo 2025-07-12\n\n\n\n/\n\n\n\n\nLectures on the Geometry of Quantization (Sean Bates, Alan Weinstein)"
+  },
+  {
+    "objectID": "Seminars/2025-07-12.html#speaker",
+    "href": "Seminars/2025-07-12.html#speaker",
+    "title": "Jul 12, 2025",
+    "section": "",
+    "text": "Xingyu Chen, Chen Wei\n\n\nWKB Method and Symplectic Geometry\n\n\n\nThis lecture first presents a clear physical image of the motivation behind the WKB approximation and its application methods from the perspective of perturbation of action, which is commonly used in physics. Later, based on the reference book “Lectures on the geometry of quantization”, we introduces symplectic manifolds—smooth manifolds equipped with a closed, nondegenerate 2-form—as the natural setting for Hamiltonian mechanics. Starting from linear symplectic geometry, we develop key concepts like Lagrangian subspaces and the canonical symplectic structure on cotangent bundles. These ideas provide a coordinate-free framework for classical dynamics and prepare the ground for geometric quantization.\n\n\n\nVideo 2025-07-12\n\n\n\n/\n\n\n\n\nLectures on the Geometry of Quantization (Sean Bates, Alan Weinstein)"
+  },
+  {
+    "objectID": "Seminars/2025-05-06.html",
+    "href": "Seminars/2025-05-06.html",
+    "title": "May 06, 2025",
+    "section": "",
+    "text": "Yiming Teng\n\n\nWess-Zumino Condition\n\n\n\nWe began by discussing gauge anomalies in chiral gauge theories and introduced the Wess–Zumino consistency condition as a constraint on admissible anomalies. This condition was then reformulated using the BRST operator, providing a cohomological perspective. Next, we introduced the descent equations and constructed anomaly terms in even-dimensional spacetimes by descending from higher-dimensional Chern characters, ensuring compatibility with the Wess–Zumino condition. This led to the establishment of a deep connection between chiral fermion theories on even-dimensional boundaries and Chern–Simons theories in the bulk.\n\n\n\nVideo 2025-05-06\n\n\n\nNotes 2025-05-06\n\n\n\n\nThe Structure of Gauge and Gravitational Anomalies (Luis Álvarez-Gaumé, Paul H. Ginsparg)\nGeometry, Topology and Physics (Mikio Nakahara)"
+  },
+  {
+    "objectID": "Seminars/2025-05-06.html#speaker",
+    "href": "Seminars/2025-05-06.html#speaker",
+    "title": "May 06, 2025",
+    "section": "",
+    "text": "Yiming Teng\n\n\nWess-Zumino Condition\n\n\n\nWe began by discussing gauge anomalies in chiral gauge theories and introduced the Wess–Zumino consistency condition as a constraint on admissible anomalies. This condition was then reformulated using the BRST operator, providing a cohomological perspective. Next, we introduced the descent equations and constructed anomaly terms in even-dimensional spacetimes by descending from higher-dimensional Chern characters, ensuring compatibility with the Wess–Zumino condition. This led to the establishment of a deep connection between chiral fermion theories on even-dimensional boundaries and Chern–Simons theories in the bulk.\n\n\n\nVideo 2025-05-06\n\n\n\nNotes 2025-05-06\n\n\n\n\nThe Structure of Gauge and Gravitational Anomalies (Luis Álvarez-Gaumé, Paul H. Ginsparg)\nGeometry, Topology and Physics (Mikio Nakahara)"
+  },
+  {
+    "objectID": "Seminars/2025-09-13.html",
+    "href": "Seminars/2025-09-13.html",
+    "title": "Sep 13, 2025",
+    "section": "",
+    "text": "Yiyi Wan\n\n\nSpin Groups and Spinors\n\n\n\nIn this lecture, we first reviewed some important results from the previous section. Then we introduced the pin groups and spin groups. By working out some explicit computations, we found isomorphisms between \\(\\mathrm{Spin}(n)\\) and a few other groups for \\(n=1,2,3\\). By studying the relationship between \\(\\mathrm{Spin}(n)\\) and \\(\\mathrm{SO}(n)\\), we derived topological properties of \\(\\mathrm{Spin}(n)\\), in particular its connectedness. Finally, we studied representations of the spin group and identified their representation spaces, the spinor spaces.\n\n\n\nVideo 2025-09-13\n\n\n\n/\n\n\n\n\nSpin Geometry (Christian Bär)"
+  },
+  {
+    "objectID": "Seminars/2025-09-13.html#speaker",
+    "href": "Seminars/2025-09-13.html#speaker",
+    "title": "Sep 13, 2025",
+    "section": "",
+    "text": "Yiyi Wan\n\n\nSpin Groups and Spinors\n\n\n\nIn this lecture, we first reviewed some important results from the previous section. Then we introduced the pin groups and spin groups. By working out some explicit computations, we found isomorphisms between \\(\\mathrm{Spin}(n)\\) and a few other groups for \\(n=1,2,3\\). By studying the relationship between \\(\\mathrm{Spin}(n)\\) and \\(\\mathrm{SO}(n)\\), we derived topological properties of \\(\\mathrm{Spin}(n)\\), in particular its connectedness. Finally, we studied representations of the spin group and identified their representation spaces, the spinor spaces.\n\n\n\nVideo 2025-09-13\n\n\n\n/\n\n\n\n\nSpin Geometry (Christian Bär)"
+  },
+  {
+    "objectID": "Seminars/2025-10-18.html",
+    "href": "Seminars/2025-10-18.html",
+    "title": "Oct 18, 2025",
+    "section": "",
+    "text": "Shang Liu\n\n\nAll’s Well that Ends Well: Endpoint Bootstrap for Conformal Line Defects\n\n\n\nA challenge in the study of conformal field theory (CFT) is to characterize the possible defects in specific bulk CFTs. Given the success of numerical bootstrap techniques applied to the characterization of bulk CFTs, it is desirable to develop similar tools to study conformal defects. In this work, we successfully demonstrate this possibility for endable conformal line defects. We achieve this by incorporating the endpoints of a conformal line defect into the numerical four-point bootstrap and exploit novel crossing symmetry relations that mix bulk and defect CFT data in a way that further possesses positivity, so that rigorous numerical bootstrap techniques are applicable. We implement this approach for the pinning field line defect of the3dIsing CFT, obtaining estimates of its defect CFT data that agree well with other recent estimates, particularly those obtained via the fuzzy sphere regularization. An interesting consequence of our bounds is nearly rigorous evidence that theZ2-symmetric defect exhibiting long range order obtained as a direct sum of two conjugate pinning field defects is unstable to domain wall proliferation.\n\n\n\nVideo 2025-10-18\n\n\n\nSlides 2025-10-18\n\n\n\n\nThe Beginning of the Endpoint Bootstrap for Conformal Line Defects (Ryan A. Lanzetta, Shang Liu, Max A. Metlitski)"
+  },
+  {
+    "objectID": "Seminars/2025-10-18.html#speaker",
+    "href": "Seminars/2025-10-18.html#speaker",
+    "title": "Oct 18, 2025",
+    "section": "",
+    "text": "Shang Liu\n\n\nAll’s Well that Ends Well: Endpoint Bootstrap for Conformal Line Defects\n\n\n\nA challenge in the study of conformal field theory (CFT) is to characterize the possible defects in specific bulk CFTs. Given the success of numerical bootstrap techniques applied to the characterization of bulk CFTs, it is desirable to develop similar tools to study conformal defects. In this work, we successfully demonstrate this possibility for endable conformal line defects. We achieve this by incorporating the endpoints of a conformal line defect into the numerical four-point bootstrap and exploit novel crossing symmetry relations that mix bulk and defect CFT data in a way that further possesses positivity, so that rigorous numerical bootstrap techniques are applicable. We implement this approach for the pinning field line defect of the3dIsing CFT, obtaining estimates of its defect CFT data that agree well with other recent estimates, particularly those obtained via the fuzzy sphere regularization. An interesting consequence of our bounds is nearly rigorous evidence that theZ2-symmetric defect exhibiting long range order obtained as a direct sum of two conjugate pinning field defects is unstable to domain wall proliferation.\n\n\n\nVideo 2025-10-18\n\n\n\nSlides 2025-10-18\n\n\n\n\nThe Beginning of the Endpoint Bootstrap for Conformal Line Defects (Ryan A. Lanzetta, Shang Liu, Max A. Metlitski)"
+  },
+  {
+    "objectID": "Seminars/2025-04-19(1).html",
+    "href": "Seminars/2025-04-19(1).html",
+    "title": "Apr 19, 2025",
+    "section": "",
+    "text": "Xianfeng Jiang\n\n\nChern-Weil Theorem\n\n\n\nWe began by reviewing the theory of de Rham cohomology and then introduced the notions of super vector spaces and super algebras. Building on the natural \\(\\mathbb{Z}_2\\)-grading of these structures, we extended the concept to vector bundles over manifolds, leading to the definitions of super vector bundles and super algebras of sections, along with their basic properties. We then generalized the classical notion of a connection on a vector bundle to the \\(\\mathbb{Z}_2\\)-graded setting via the Quillen superconnection. Within this framework, we presented and proved the Chern–Weil theorem for characteristic classes. Super vector bundles and their connections serve as a foundational tool in the study of the Atiyah–Singer Index Theorem.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2025-04-19(1).html#speaker",
+    "href": "Seminars/2025-04-19(1).html#speaker",
+    "title": "Apr 19, 2025",
+    "section": "",
+    "text": "Xianfeng Jiang\n\n\nChern-Weil Theorem\n\n\n\nWe began by reviewing the theory of de Rham cohomology and then introduced the notions of super vector spaces and super algebras. Building on the natural \\(\\mathbb{Z}_2\\)-grading of these structures, we extended the concept to vector bundles over manifolds, leading to the definitions of super vector bundles and super algebras of sections, along with their basic properties. We then generalized the classical notion of a connection on a vector bundle to the \\(\\mathbb{Z}_2\\)-graded setting via the Quillen superconnection. Within this framework, we presented and proved the Chern–Weil theorem for characteristic classes. Super vector bundles and their connections serve as a foundational tool in the study of the Atiyah–Singer Index Theorem.\n\n\n\nVideo 2025-04-19\n\n\n\nNotes 2025-04-19\n\n\n\n/"
+  },
+  {
+    "objectID": "Seminars/2026-05-30.html",
+    "href": "Seminars/2026-05-30.html",
     "title": "May 09, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nAn Invitation to Topological Orders and Category Theory (5)\n\n\n\nFollowing our previous study of 1d domain walls, we continue by studying gapped 0d domain walls between 1d topological orders. We then introduce the notion of condensation completion. Finally, we explain how all gapped domain walls can be organized within fusion 2-categories.\n\n\n\nVideo 2026-05-09\n\n\n\n/\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
+    "text": "Chen Wei\n\n\nIntroduction to higher algebra and higher category theory\n\n\n\nThis lecture introduces higher algebra and higher category theory, from monoidal categories to centralizers. We begin with monoidal and braided monoidal categories, then define algebraic structures in the two-category of ordinary categories. Using delooping, we construct higher monoidal categories and discuss condensations and separable algebras. Physical examples include anyons in topological orders, where braiding arises from particle exchange. We conclude with the notion of centralizers, unifying Drinfeld and Müger centers.\n\n\n\nVideo 2026-05-30\n\n\n\nNotes 2026-05-30\n\n\n\n\nHigher condensation theory (Liang Kong, Zhi-Hao Zhang, Jiaheng Zhao, Hao Zheng)"
   },
   {
-    "objectID": "Seminars/2026-05-09.html#speaker",
-    "href": "Seminars/2026-05-09.html#speaker",
+    "objectID": "Seminars/2026-05-30.html#speaker",
+    "href": "Seminars/2026-05-30.html#speaker",
     "title": "May 09, 2026",
     "section": "",
-    "text": "Yiyi Wan\n\n\nAn Invitation to Topological Orders and Category Theory (5)\n\n\n\nFollowing our previous study of 1d domain walls, we continue by studying gapped 0d domain walls between 1d topological orders. We then introduce the notion of condensation completion. Finally, we explain how all gapped domain walls can be organized within fusion 2-categories.\n\n\n\nVideo 2026-05-09\n\n\n\n/\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
+    "text": "Chen Wei\n\n\nIntroduction to higher algebra and higher category theory\n\n\n\nThis lecture introduces higher algebra and higher category theory, from monoidal categories to centralizers. We begin with monoidal and braided monoidal categories, then define algebraic structures in the two-category of ordinary categories. Using delooping, we construct higher monoidal categories and discuss condensations and separable algebras. Physical examples include anyons in topological orders, where braiding arises from particle exchange. We conclude with the notion of centralizers, unifying Drinfeld and Müger centers.\n\n\n\nVideo 2026-05-30\n\n\n\nNotes 2026-05-30\n\n\n\n\nHigher condensation theory (Liang Kong, Zhi-Hao Zhang, Jiaheng Zhao, Hao Zheng)"
   },
   {
-    "objectID": "Seminars/2026-05-23.html",
-    "href": "Seminars/2026-05-23.html",
-    "title": "May 23, 2026",
+    "objectID": "Seminars/2025-08-23.html",
+    "href": "Seminars/2025-08-23.html",
+    "title": "Aug 23, 2025",
     "section": "",
-    "text": "Honghao Jing\n\n\nAn Introduction to Homological Mirror Symmetry\n\n\n\nThis talk will begin with an introduction to Fukaya categories and the homological mirror symmetry conjecture. We will then sketch the proof of HMS for elliptic curves, using it as a concrete example to illustrate the concepts introduced earlier. In the second part of the talk, we will discuss possible approaches to two broader questions: how SYZ implies HMS, and how one studies functoriality in mirror symmetry.\n\n\n\nVideo 2026-05-23\n\n\n\nNotes 2026-05-23\n\n\n\n/"
+    "text": "Yuxiao Xie\n\n\nConstruction of Liouville Conformal Field Theory\n\n\n\nIn this talk, we introduced the main ideas in the mathematical construction of the path integrals in Liouville Conformal Field Theory. Taking inspiration from the finite-dimensional case, the Dirichlet energy term leads to the definition of Gaussian Free Fields, a probabilistic tool for studying infinite-dimensional Gaussian integrals. The linear curvature term amounts to a translation on this space, a process known as the Girsanov transform. Finally, the Liouville potential term is defined by introducing the Gaussian Multiplicative Chaos.\n\n\n\nVideo 2025-08-23\n\n\n\nLiouville CFT (Yuxiao Xie)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
   },
   {
-    "objectID": "Seminars/2026-05-23.html#speaker",
-    "href": "Seminars/2026-05-23.html#speaker",
-    "title": "May 23, 2026",
+    "objectID": "Seminars/2025-08-23.html#speaker",
+    "href": "Seminars/2025-08-23.html#speaker",
+    "title": "Aug 23, 2025",
     "section": "",
-    "text": "Honghao Jing\n\n\nAn Introduction to Homological Mirror Symmetry\n\n\n\nThis talk will begin with an introduction to Fukaya categories and the homological mirror symmetry conjecture. We will then sketch the proof of HMS for elliptic curves, using it as a concrete example to illustrate the concepts introduced earlier. In the second part of the talk, we will discuss possible approaches to two broader questions: how SYZ implies HMS, and how one studies functoriality in mirror symmetry.\n\n\n\nVideo 2026-05-23\n\n\n\nNotes 2026-05-23\n\n\n\n/"
+    "text": "Yuxiao Xie\n\n\nConstruction of Liouville Conformal Field Theory\n\n\n\nIn this talk, we introduced the main ideas in the mathematical construction of the path integrals in Liouville Conformal Field Theory. Taking inspiration from the finite-dimensional case, the Dirichlet energy term leads to the definition of Gaussian Free Fields, a probabilistic tool for studying infinite-dimensional Gaussian integrals. The linear curvature term amounts to a translation on this space, a process known as the Girsanov transform. Finally, the Liouville potential term is defined by introducing the Gaussian Multiplicative Chaos.\n\n\n\nVideo 2025-08-23\n\n\n\nLiouville CFT (Yuxiao Xie)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
   },
   {
-    "objectID": "Seminars/2025-05-17.html",
-    "href": "Seminars/2025-05-17.html",
-    "title": "May 17, 2025",
+    "objectID": "Seminars/2026-01-24.html",
+    "href": "Seminars/2026-01-24.html",
+    "title": "Jan 24, 2026",
     "section": "",
-    "text": "Ran Luo\n\n\nSPT Construction\n\n\n\nWe began by introducing the Lieb-Robinson bound, which provides estimates on the correlations between local operators in lattice systems, thereby motivating the notion of a causal light cone on the lattice. We then defined quasi-local unitary operators and discussed their implementation complexity in terms of quantum circuits. Building on these concepts, we explored the definition of symmetry-protected topological (SPT) phases, characterized by whether each quantum gate respects the underlying symmetry. Finally, we examined the cluster chain model as a concrete example of an SPT phase, analyzed its decorated domain-wall structure, and connected it to projective representations, thereby establishing a classification scheme for bosonic SPT phases.\n\n\n\nVideo 2025-05-17\n\n\n\nNotes 2025-05-17\n\n\n\n\nLocal Unitary Transformation, Long-range Quantum Entanglement, Wave Function Renormalization, and Topological Order (Xie Chen, Zheng-Cheng Gu, and Xiao-Gang Wen)\nLocality in Quantum Systems (Matthew B. Hastings)\nQuantum Algorithm for Simulating Real Time Evolution of Lattice Hamiltonians (Jeongwan Haah, Matthew B. Hastings, Robin Kothari, Guang Hao Low)\nQuantum Phases of Matter (John McGreevy)"
+    "text": "Zhongkai Tao\n\n\nSome Spectral Theory Problems in Condensed Matter Physics\n\n\n\nIn this talk, I will discuss some fundamental spectral theory problems arising from recent studies in condensed matter physics. The main topics include the spectral structure of periodic operators on ^n, as well as the study of magic angles and flat bands in models of twisted bilayer graphene, which provide a particularly interesting class of periodic operators.\n\n\n\n\nVideo 2026-01-24\n\n\n\n\n\nNotes 2026-01-24\n\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2025-05-17.html#speaker",
-    "href": "Seminars/2025-05-17.html#speaker",
-    "title": "May 17, 2025",
+    "objectID": "Seminars/2026-01-24.html#speaker",
+    "href": "Seminars/2026-01-24.html#speaker",
+    "title": "Jan 24, 2026",
     "section": "",
-    "text": "Ran Luo\n\n\nSPT Construction\n\n\n\nWe began by introducing the Lieb-Robinson bound, which provides estimates on the correlations between local operators in lattice systems, thereby motivating the notion of a causal light cone on the lattice. We then defined quasi-local unitary operators and discussed their implementation complexity in terms of quantum circuits. Building on these concepts, we explored the definition of symmetry-protected topological (SPT) phases, characterized by whether each quantum gate respects the underlying symmetry. Finally, we examined the cluster chain model as a concrete example of an SPT phase, analyzed its decorated domain-wall structure, and connected it to projective representations, thereby establishing a classification scheme for bosonic SPT phases.\n\n\n\nVideo 2025-05-17\n\n\n\nNotes 2025-05-17\n\n\n\n\nLocal Unitary Transformation, Long-range Quantum Entanglement, Wave Function Renormalization, and Topological Order (Xie Chen, Zheng-Cheng Gu, and Xiao-Gang Wen)\nLocality in Quantum Systems (Matthew B. Hastings)\nQuantum Algorithm for Simulating Real Time Evolution of Lattice Hamiltonians (Jeongwan Haah, Matthew B. Hastings, Robin Kothari, Guang Hao Low)\nQuantum Phases of Matter (John McGreevy)"
+    "text": "Zhongkai Tao\n\n\nSome Spectral Theory Problems in Condensed Matter Physics\n\n\n\nIn this talk, I will discuss some fundamental spectral theory problems arising from recent studies in condensed matter physics. The main topics include the spectral structure of periodic operators on ^n, as well as the study of magic angles and flat bands in models of twisted bilayer graphene, which provide a particularly interesting class of periodic operators.\n\n\n\n\nVideo 2026-01-24\n\n\n\n\n\nNotes 2026-01-24\n\n\n\n\n/"
   },
   {
-    "objectID": "Seminars/2026-02-07.html",
-    "href": "Seminars/2026-02-07.html",
-    "title": "Feb 07, 2026",
+    "objectID": "Seminars/2025-11-15.html",
+    "href": "Seminars/2025-11-15.html",
+    "title": "Nov 15, 2025",
     "section": "",
-    "text": "Ruizhi Liu\n\n\nAnomalous Symmetries in Mixed-state Phases: a Perspective from Operator Algebras\n\n\n\nWe extend the notion of strong symmetry to infinite-volume quantum systems, where states need not be described by density operators. We establish several equivalent characterizations of strong symmetry—most notably in terms of local order parameters—and show their consistency with conventional finite-volume definitions. This framework allows a precise characterization of strong-to-weak spontaneous symmetry breaking using local operators. Finally, we introduce von Neumann symmetries, a natural generalization of strong symmetries that accommodates anti-unitary symmetries, and derive a Lieb–Schultz–Mattis type anomaly constraint for such symmetries in quantum spin chains. This talk is based on my joint work with Jinmin Yi and Dominic Else (to appear on arXiv).\n\n\n\n\nVideo 2026-02-07\n\n\n\n\n\nSlides 2026-02-07\n\n\n\n\n/"
+    "text": "Weiguang Cao\n\n\nNon-invertible Symmetries and SPT on Lattice\n\n\n\nI will discuss noninvertible symmetries and the associated noninvertible symmetry-protected topological (NISPT) phases in lattice systems. I will begin with the simplest example, the Kramers–Wannier (KW) duality symmetry, which arises from gauging a \\(\\mathbb Z_2\\) symmetry on the lattice. I will then explain how more elaborate noninvertible symmetries, such as Rep\\((D_8)\\), can be generated from KW via a sandwich construction. These new symmetries naturally give rise to new quantum phases of matter. Using a duality-based method, I will show how to classify NISPTs and realize them explicitly in lattice models. The resulting constructions provide concrete platforms that can be probed numerically and, potentially, in future experiments.\n\n\n\n\nVideo 2025-11-15\n\n\n\n\n\nNotes 2025-11-15\n\n\n\n\n\nTensor Networks for Non-invertible Symmetries in 3+1d and Beyond (Pranay Gorantla, Shu-Heng Shao, and Nathanan Tantivasadakarn)\nCluster State as a Non-invertible Symmetry Protected Topological Phase (Sahand Seifnashri, Shu-Heng Shao)\nDuality Viewpoint of Noninvertible Symmetry Protected Topological Phases (Weiguang Cao, Masahito Yamazaki, and Linhao Li)"
   },
   {
-    "objectID": "Seminars/2026-02-07.html#speaker",
-    "href": "Seminars/2026-02-07.html#speaker",
-    "title": "Feb 07, 2026",
+    "objectID": "Seminars/2025-11-15.html#speaker",
+    "href": "Seminars/2025-11-15.html#speaker",
+    "title": "Nov 15, 2025",
     "section": "",
-    "text": "Ruizhi Liu\n\n\nAnomalous Symmetries in Mixed-state Phases: a Perspective from Operator Algebras\n\n\n\nWe extend the notion of strong symmetry to infinite-volume quantum systems, where states need not be described by density operators. We establish several equivalent characterizations of strong symmetry—most notably in terms of local order parameters—and show their consistency with conventional finite-volume definitions. This framework allows a precise characterization of strong-to-weak spontaneous symmetry breaking using local operators. Finally, we introduce von Neumann symmetries, a natural generalization of strong symmetries that accommodates anti-unitary symmetries, and derive a Lieb–Schultz–Mattis type anomaly constraint for such symmetries in quantum spin chains. This talk is based on my joint work with Jinmin Yi and Dominic Else (to appear on arXiv).\n\n\n\n\nVideo 2026-02-07\n\n\n\n\n\nSlides 2026-02-07\n\n\n\n\n/"
+    "text": "Weiguang Cao\n\n\nNon-invertible Symmetries and SPT on Lattice\n\n\n\nI will discuss noninvertible symmetries and the associated noninvertible symmetry-protected topological (NISPT) phases in lattice systems. I will begin with the simplest example, the Kramers–Wannier (KW) duality symmetry, which arises from gauging a \\(\\mathbb Z_2\\) symmetry on the lattice. I will then explain how more elaborate noninvertible symmetries, such as Rep\\((D_8)\\), can be generated from KW via a sandwich construction. These new symmetries naturally give rise to new quantum phases of matter. Using a duality-based method, I will show how to classify NISPTs and realize them explicitly in lattice models. The resulting constructions provide concrete platforms that can be probed numerically and, potentially, in future experiments.\n\n\n\n\nVideo 2025-11-15\n\n\n\n\n\nNotes 2025-11-15\n\n\n\n\n\nTensor Networks for Non-invertible Symmetries in 3+1d and Beyond (Pranay Gorantla, Shu-Heng Shao, and Nathanan Tantivasadakarn)\nCluster State as a Non-invertible Symmetry Protected Topological Phase (Sahand Seifnashri, Shu-Heng Shao)\nDuality Viewpoint of Noninvertible Symmetry Protected Topological Phases (Weiguang Cao, Masahito Yamazaki, and Linhao Li)"
   },
   {
-    "objectID": "Seminars/2025-09-06.html",
-    "href": "Seminars/2025-09-06.html",
-    "title": "Sep 06, 2025",
+    "objectID": "Seminars/2026-03-21(2).html",
+    "href": "Seminars/2026-03-21(2).html",
+    "title": "Mar 21, 2026",
     "section": "",
-    "text": "Junchen Rong\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?\n\n\n\nIrrational CFTs in 1+1d with a discrete spectrum and no conserved currents other than the stress-tensor are expected to be generic, unsolvable by standard methods, and hard to construct explicitly. We introduce a lattice model that realizes a candidate for such a CFT as a conformal phase of matter without fine-tuning. The model is constructed by coupling \\(N\\geq2\\) golden anyon chains together, preserving \\(N\\) copies of the Fibonacci non-invertible symmetry. We use the MPS/DMRG approach to study this model numerically, which allows us to calculate the corresponding conformal data, obtaining hints of its irrationality. As a byproduct of our analysis, we provide an extensive list of rational CFTs with \\(1&lt;c&lt;2.1\\).\n\n\n\nVideo 2025-09-06\n\n\n\nNon-rational CFT from Coupled Anyon Chains\n\n\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?"
+    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (2)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-03-21\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
   },
   {
-    "objectID": "Seminars/2025-09-06.html#speaker",
-    "href": "Seminars/2025-09-06.html#speaker",
-    "title": "Sep 06, 2025",
+    "objectID": "Seminars/2026-03-21(2).html#speaker",
+    "href": "Seminars/2026-03-21(2).html#speaker",
+    "title": "Mar 21, 2026",
     "section": "",
-    "text": "Junchen Rong\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?\n\n\n\nIrrational CFTs in 1+1d with a discrete spectrum and no conserved currents other than the stress-tensor are expected to be generic, unsolvable by standard methods, and hard to construct explicitly. We introduce a lattice model that realizes a candidate for such a CFT as a conformal phase of matter without fine-tuning. The model is constructed by coupling \\(N\\geq2\\) golden anyon chains together, preserving \\(N\\) copies of the Fibonacci non-invertible symmetry. We use the MPS/DMRG approach to study this model numerically, which allows us to calculate the corresponding conformal data, obtaining hints of its irrationality. As a byproduct of our analysis, we provide an extensive list of rational CFTs with \\(1&lt;c&lt;2.1\\).\n\n\n\nVideo 2025-09-06\n\n\n\nNon-rational CFT from Coupled Anyon Chains\n\n\n\n\nIrrational CFTs from Coupled Anyon Chains with Non-invertible Symmetries?"
+    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (2)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-03-21\n\n\n\n\nLectures on Formal and Rigid Geometry (Siegfried Bosch)"
   },
   {
-    "objectID": "Seminars/2025-03-22(2).html",
-    "href": "Seminars/2025-03-22(2).html",
-    "title": "Mar 22, 2025",
+    "objectID": "Seminars/2025-03-29.html",
+    "href": "Seminars/2025-03-29.html",
+    "title": "Mar 29, 2025",
     "section": "",
-    "text": "Yiyi Wan\n\n\nYang-Mills Theory\n\n\n\nWe began with the foundational definitions of principal bundles and explored the associated notions of connection and curvature. Building on this framework, we introduced the Yang–Mills action within the context of gauge theory and discussed its physical and mathematical significance.\n\n\n\nVideo(2) 2025-03-22\n\n\n\nNotes(2) 2025-03-22\n\n\n\n\nPrincipal Bundles: the Classical Case (Stephen Bruce Sontz)"
+    "text": "Yiyi Wan\n\n\nChiral Anomaly\n\n\n\nWe began by reviewing the derivation of Noether’s theorem in classical field theory, and then introduced the Ward identity in the context of quantum field theory. Using the example of a massless Dirac fermion, we investigated the emergence of the chiral anomaly and analyzed the breaking of axial symmetry, leading to a non-vanishing divergence of the conserved current. This phenomenon is then connected to the Atiyah–Singer index theorem, allowing us to compute the partition function on a compact 4d manifold without gravity. Finally, we applied the generalized Atiyah–Patodi–Singer index theorem to extend our conclusions to the case of 3+1d topological insulators.\n\n\n\nVideo 2025-03-29\n\n\n\nNotes 2025-03-29\n\n\n\n\nGauge Theory (David Tong)\nTopological Field Theory of Time-Reversal Invariant Insulators (Xiao-Liang Qi, Taylor Hughes and Shou-Cheng Zhang)"
   },
   {
-    "objectID": "Seminars/2025-03-22(2).html#speaker",
-    "href": "Seminars/2025-03-22(2).html#speaker",
-    "title": "Mar 22, 2025",
+    "objectID": "Seminars/2025-03-29.html#speaker",
+    "href": "Seminars/2025-03-29.html#speaker",
+    "title": "Mar 29, 2025",
     "section": "",
-    "text": "Yiyi Wan\n\n\nYang-Mills Theory\n\n\n\nWe began with the foundational definitions of principal bundles and explored the associated notions of connection and curvature. Building on this framework, we introduced the Yang–Mills action within the context of gauge theory and discussed its physical and mathematical significance.\n\n\n\nVideo(2) 2025-03-22\n\n\n\nNotes(2) 2025-03-22\n\n\n\n\nPrincipal Bundles: the Classical Case (Stephen Bruce Sontz)"
+    "text": "Yiyi Wan\n\n\nChiral Anomaly\n\n\n\nWe began by reviewing the derivation of Noether’s theorem in classical field theory, and then introduced the Ward identity in the context of quantum field theory. Using the example of a massless Dirac fermion, we investigated the emergence of the chiral anomaly and analyzed the breaking of axial symmetry, leading to a non-vanishing divergence of the conserved current. This phenomenon is then connected to the Atiyah–Singer index theorem, allowing us to compute the partition function on a compact 4d manifold without gravity. Finally, we applied the generalized Atiyah–Patodi–Singer index theorem to extend our conclusions to the case of 3+1d topological insulators.\n\n\n\nVideo 2025-03-29\n\n\n\nNotes 2025-03-29\n\n\n\n\nGauge Theory (David Tong)\nTopological Field Theory of Time-Reversal Invariant Insulators (Xiao-Liang Qi, Taylor Hughes and Shou-Cheng Zhang)"
   },
   {
-    "objectID": "Seminars/2025-10-25.html",
-    "href": "Seminars/2025-10-25.html",
-    "title": "Oct 25, 2025",
+    "objectID": "Seminars/2026-01-31.html",
+    "href": "Seminars/2026-01-31.html",
+    "title": "Jan 31, 2026",
     "section": "",
-    "text": "Ran Luo\n\n\nAnomaly from Moving Defects for Continuous Symmetries\n\n\n\nSymmetries and their anomalies in quantum field theories has been of great concern for decades. Predecessors has developed a comprehensive framework for ’t Hooft anomalies, which is described by a topological quantum field theory of 1-higher dimension (or equivalently, invertible field theory, symmetry-protected topological phase). We introduce the basic background of anomaly given by characteristic classes (anomaly polynomials), and derive a bridge towards principal bundles with flat connection within which we construct the generalized global symmetries.\nThe center of this work [2510.14722] is to show that the anomaly of Lie group symmetries can be probed by defect F-moves, exactly analogous to the case of anomalous discrete group symmetries. We present an explicit calculation of the gauge configuration and transformation corresponding to this F-move, and obtain a phase factor described by a class in Lie group cohomology with discrete topology.\n\n\n\nVideo 2025-10-25\n\n\n\nNotes 2025-10-25\n\n\n\n\nAnomaly of Continuous Symmetries from Topological Defect Network (Qiang Jia, Ran Luo, Jiahua Tian, Yi-Nan Wang, Yi Zhang)"
+    "text": "Weicheng Ye\n\n\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension\n\n\n\nWe establish a comprehensive framework for characterizing the infrared (IR) phases of a fermionic quantum theory in three spatial dimensions, based on its quantum anomalies associated with a finite symmetry. We uncover a fundamental dichotomy among these anomalies: the first class of anomalies can always be realized by symmetric gapped states, while the second class can never be realized by gapped states without breaking the given symmetry, establishing the phenomenon of symmetry-enforced gaplessness in these settings. Moreover, we write down the candidate gapped states that theories with the first class of anomalies can flow to in the IR. As an application, we provide concrete predictions of the IR phases of (3+1)-dimensional gauge theories based on our results. Our results also suggest that systems with discrete chiral anomalies cannot be gapped out by adding arbitrary bosonic degrees of freedom.\n\n\n\n\nVideo 2026-01-31\n\n\n\n\n\nNotes 2026-01-31\n\n\n\n\n\nHow to Build Anomalous (3+1)d Topological Quantum Field Theories (Arun Debray, Weicheng Ye, Matthew Yu)\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension (Arun Debray, Matthew Yu, Weicheng Ye)"
   },
   {
-    "objectID": "Seminars/2025-10-25.html#speaker",
-    "href": "Seminars/2025-10-25.html#speaker",
-    "title": "Oct 25, 2025",
+    "objectID": "Seminars/2026-01-31.html#speaker",
+    "href": "Seminars/2026-01-31.html#speaker",
+    "title": "Jan 31, 2026",
     "section": "",
-    "text": "Ran Luo\n\n\nAnomaly from Moving Defects for Continuous Symmetries\n\n\n\nSymmetries and their anomalies in quantum field theories has been of great concern for decades. Predecessors has developed a comprehensive framework for ’t Hooft anomalies, which is described by a topological quantum field theory of 1-higher dimension (or equivalently, invertible field theory, symmetry-protected topological phase). We introduce the basic background of anomaly given by characteristic classes (anomaly polynomials), and derive a bridge towards principal bundles with flat connection within which we construct the generalized global symmetries.\nThe center of this work [2510.14722] is to show that the anomaly of Lie group symmetries can be probed by defect F-moves, exactly analogous to the case of anomalous discrete group symmetries. We present an explicit calculation of the gauge configuration and transformation corresponding to this F-move, and obtain a phase factor described by a class in Lie group cohomology with discrete topology.\n\n\n\nVideo 2025-10-25\n\n\n\nNotes 2025-10-25\n\n\n\n\nAnomaly of Continuous Symmetries from Topological Defect Network (Qiang Jia, Ran Luo, Jiahua Tian, Yi-Nan Wang, Yi Zhang)"
+    "text": "Weicheng Ye\n\n\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension\n\n\n\nWe establish a comprehensive framework for characterizing the infrared (IR) phases of a fermionic quantum theory in three spatial dimensions, based on its quantum anomalies associated with a finite symmetry. We uncover a fundamental dichotomy among these anomalies: the first class of anomalies can always be realized by symmetric gapped states, while the second class can never be realized by gapped states without breaking the given symmetry, establishing the phenomenon of symmetry-enforced gaplessness in these settings. Moreover, we write down the candidate gapped states that theories with the first class of anomalies can flow to in the IR. As an application, we provide concrete predictions of the IR phases of (3+1)-dimensional gauge theories based on our results. Our results also suggest that systems with discrete chiral anomalies cannot be gapped out by adding arbitrary bosonic degrees of freedom.\n\n\n\n\nVideo 2026-01-31\n\n\n\n\n\nNotes 2026-01-31\n\n\n\n\n\nHow to Build Anomalous (3+1)d Topological Quantum Field Theories (Arun Debray, Weicheng Ye, Matthew Yu)\nSymmetric Gapped States and Symmetry-Enforced Gaplessness in 3-dimension (Arun Debray, Matthew Yu, Weicheng Ye)"
   },
   {
-    "objectID": "Seminars/2025-05-10.html",
-    "href": "Seminars/2025-05-10.html",
-    "title": "May 10, 2025",
+    "objectID": "Seminars/2026-04-11.html",
+    "href": "Seminars/2026-04-11.html",
+    "title": "Apr 11, 2026",
     "section": "",
-    "text": "Yicheng Zhou\n\n\nTopological K-theory\n\n\n\nWe began by focusing on topological K-theory for topological spaces, aiming to clarify its foundational concepts and derive several essential properties. We then explored algebraic K-theory for \\(C^*\\)-algebras and compared it with topological K-theory through concrete examples. Finally, we introduced the notion of “spectrum–algebra correspondence” to establish an intuitive connection between the two theories.\n\n\n\nVideo 2025-05-10\n\n\n\nNotes 2025-05-10\n\n\n\n\nK-Theory and Elliptic Operators (Gregory D. Landweber)"
+    "text": "Chen Wei\n\n\nAn Invitation to Topological Orders and Category Theory (3)\n\n\n\nWe explore how anyonic excitations (or particle‑like topological defects) are organized into unitary modular tensor categories, whose braiding data encode fractional and non‑abelian statistics. The nondegeneracy condition, captured by the Müger center, is shown to be equivalent to anomaly freedom, guaranteeing a consistent definition on closed manifolds. This framework provides a complete and rigorous classification of 2d topological orders.\n\n\n\nVideo 2026-04-11\n\n\n\nNotes 2026-04-11\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
   },
   {
-    "objectID": "Seminars/2025-05-10.html#speaker",
-    "href": "Seminars/2025-05-10.html#speaker",
-    "title": "May 10, 2025",
+    "objectID": "Seminars/2026-04-11.html#speaker",
+    "href": "Seminars/2026-04-11.html#speaker",
+    "title": "Apr 11, 2026",
     "section": "",
-    "text": "Yicheng Zhou\n\n\nTopological K-theory\n\n\n\nWe began by focusing on topological K-theory for topological spaces, aiming to clarify its foundational concepts and derive several essential properties. We then explored algebraic K-theory for \\(C^*\\)-algebras and compared it with topological K-theory through concrete examples. Finally, we introduced the notion of “spectrum–algebra correspondence” to establish an intuitive connection between the two theories.\n\n\n\nVideo 2025-05-10\n\n\n\nNotes 2025-05-10\n\n\n\n\nK-Theory and Elliptic Operators (Gregory D. Landweber)"
+    "text": "Chen Wei\n\n\nAn Invitation to Topological Orders and Category Theory (3)\n\n\n\nWe explore how anyonic excitations (or particle‑like topological defects) are organized into unitary modular tensor categories, whose braiding data encode fractional and non‑abelian statistics. The nondegeneracy condition, captured by the Müger center, is shown to be equivalent to anomaly freedom, guaranteeing a consistent definition on closed manifolds. This framework provides a complete and rigorous classification of 2d topological orders.\n\n\n\nVideo 2026-04-11\n\n\n\nNotes 2026-04-11\n\n\n\n\nAn invitation to topological orders and category theory (Liang Kong, Zhi-Hao Zhang)"
   },
   {
-    "objectID": "Seminars/2025-12-20.html",
-    "href": "Seminars/2025-12-20.html",
-    "title": "Dec 20, 2025",
+    "objectID": "Seminars/2026-11-19.html",
+    "href": "Seminars/2026-11-19.html",
+    "title": "Nov 12, 2026",
     "section": "",
-    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (3)\n\n\n\nWe study a conformal field theory that arises in the infinite-volume limit of a spin chain with \\(U_q(\\mathfrak{sl}_2)\\) global symmetry. Most operators in the theory are defect-ending operators which allows \\(U_q(\\mathfrak{sl}_2)\\) symmetry transformations to act on them in a consistent way. We use Coulomb gas techniques to construct correlation functions and compute all OPE coefficients of the model, as well as to prove that the properties imposed by the quantum group symmetry are indeed satisfied by the correlation functions. In particular, we treat the non-chiral operators present in the theory. Free boson realization elucidates the origin of the defects attached to the operators. We also comment on the role of quantum group in generalized minimal models.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n\nNotes 2025-12-20\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)\nQuantum Groups as Global Symmetries II. Coulomb Gas Construction (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan, Aleksandr Zhabin)"
+    "text": "Yiyi Wan\n\n\nAlgebraic structure of 2d rational conformal field theory (5/x)\n\n\n\nBuilding on the modular tensor category structure discussed in the previous seminar, this talk explores the additional algebraic data needed to describe an open–closed rational conformal field theory. The aim is to explain the geometric meaning and overall algebraic structure of the theory, leaving lengthy analytic proofs aside. If time permits, we will also discuss how boundary states arise naturally within this framework.\n\n\n\nVideo 2026-11-19\n\n\n\nNotes 2026-11-19\n\n\n\n\nOpen-string vertex algebras, tensor categories and operads (Yi-Zhi Huang, Liang Kong)\nOpen-closed field algebras (Liang Kong)"
   },
   {
-    "objectID": "Seminars/2025-12-20.html#speaker",
-    "href": "Seminars/2025-12-20.html#speaker",
-    "title": "Dec 20, 2025",
+    "objectID": "Seminars/2026-11-19.html#speaker",
+    "href": "Seminars/2026-11-19.html#speaker",
+    "title": "Nov 12, 2026",
     "section": "",
-    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (3)\n\n\n\nWe study a conformal field theory that arises in the infinite-volume limit of a spin chain with \\(U_q(\\mathfrak{sl}_2)\\) global symmetry. Most operators in the theory are defect-ending operators which allows \\(U_q(\\mathfrak{sl}_2)\\) symmetry transformations to act on them in a consistent way. We use Coulomb gas techniques to construct correlation functions and compute all OPE coefficients of the model, as well as to prove that the properties imposed by the quantum group symmetry are indeed satisfied by the correlation functions. In particular, we treat the non-chiral operators present in the theory. Free boson realization elucidates the origin of the defects attached to the operators. We also comment on the role of quantum group in generalized minimal models.\n\n\n\n\nVideo 2025-12-20\n\n\n\n\n\nNotes 2025-12-20\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)\nQuantum Groups as Global Symmetries II. Coulomb Gas Construction (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan, Aleksandr Zhabin)"
-  },
-  {
-    "objectID": "Seminars/2026-06-06.html",
-    "href": "Seminars/2026-06-06.html",
-    "title": "Jun 06, 2026",
-    "section": "",
-    "text": "Chenxi Zeng\n\n\nBoundary-bulk relation in topological orders\n\n\n\nWe study the relation between an anomaly-free n+1D topological order and its nD gapped boundary phases by the introducing the notion of morphism between two topological orders of the same dimension. We argue that the n+1D bulk anomaly-free topological order for a given nD gapped boundary phase is unique. We show that the n+1D “bulk” phase is given by the “center” of the nD boundary phase. In other words, the geometric notion of the “bulk” corresponds precisely to the algebraic notion of the “center”. We achieve this by first introducing the notion of a morphism between two (potentially anomalous) topological orders of the same dimension, then proving that the notion of the “bulk” satisfies the same universal property as that of the “center” of an algebra in mathematics, i.e. “bulk = center”. The entire argument does notrequire us to know the precise mathematical description of a (potentially anomalous) topological order. This lecture closely follow the paper 1702.00673.\n\n\n\nVideo 2026-06-06\n\n\n\n/\n\n\n\n\nBoundary-bulk relation in topological orders (Liang Kong, Xiao-Gang Wen, Hao Zheng)"
-  },
-  {
-    "objectID": "Seminars/2026-06-06.html#speaker",
-    "href": "Seminars/2026-06-06.html#speaker",
-    "title": "Jun 06, 2026",
-    "section": "",
-    "text": "Chenxi Zeng\n\n\nBoundary-bulk relation in topological orders\n\n\n\nWe study the relation between an anomaly-free n+1D topological order and its nD gapped boundary phases by the introducing the notion of morphism between two topological orders of the same dimension. We argue that the n+1D bulk anomaly-free topological order for a given nD gapped boundary phase is unique. We show that the n+1D “bulk” phase is given by the “center” of the nD boundary phase. In other words, the geometric notion of the “bulk” corresponds precisely to the algebraic notion of the “center”. We achieve this by first introducing the notion of a morphism between two (potentially anomalous) topological orders of the same dimension, then proving that the notion of the “bulk” satisfies the same universal property as that of the “center” of an algebra in mathematics, i.e. “bulk = center”. The entire argument does notrequire us to know the precise mathematical description of a (potentially anomalous) topological order. This lecture closely follow the paper 1702.00673.\n\n\n\nVideo 2026-06-06\n\n\n\n/\n\n\n\n\nBoundary-bulk relation in topological orders (Liang Kong, Xiao-Gang Wen, Hao Zheng)"
-  },
-  {
-    "objectID": "Seminars/2025-11-01.html",
-    "href": "Seminars/2025-11-01.html",
-    "title": "Nov 01, 2025",
-    "section": "",
-    "text": "Zheng Zhou\n\n\nAn Introduction to Studying 3D CFTs on the Fuzzy Sphere\n\n\n\nConformal field theories are central to modern condensed matter and high energy physics. Their solutions in space-time dimensions higher than two remain challenging. The fuzzy sphere regularisation is a recently-proposed method to address this problem. In this talk, I will introduce how fuzzy sphere helps studying CFTs in 3D through the simplest example of the 3D Ising CFT. I will then review its development since the proposal. This talk will be partly based on arXiv:2503.00100.\n\n\n\n\nVideo 2025-11-01\n\n\n\n\n\nSlides 2025-11-01\n\n\n\n\n\nA New Series of 3D CFTs with \\(Sp(N)\\) Global Symmetry on Fuzzy Sphere（Zheng Zhou, Yin-Chen He）\nFuzzifiED : Julia Package for Numerics on the Fuzzy Sphere (Zheng Zhou)"
-  },
-  {
-    "objectID": "Seminars/2025-11-01.html#speaker",
-    "href": "Seminars/2025-11-01.html#speaker",
-    "title": "Nov 01, 2025",
-    "section": "",
-    "text": "Zheng Zhou\n\n\nAn Introduction to Studying 3D CFTs on the Fuzzy Sphere\n\n\n\nConformal field theories are central to modern condensed matter and high energy physics. Their solutions in space-time dimensions higher than two remain challenging. The fuzzy sphere regularisation is a recently-proposed method to address this problem. In this talk, I will introduce how fuzzy sphere helps studying CFTs in 3D through the simplest example of the 3D Ising CFT. I will then review its development since the proposal. This talk will be partly based on arXiv:2503.00100.\n\n\n\n\nVideo 2025-11-01\n\n\n\n\n\nSlides 2025-11-01\n\n\n\n\n\nA New Series of 3D CFTs with \\(Sp(N)\\) Global Symmetry on Fuzzy Sphere（Zheng Zhou, Yin-Chen He）\nFuzzifiED : Julia Package for Numerics on the Fuzzy Sphere (Zheng Zhou)"
-  },
-  {
-    "objectID": "Seminars/2025-11-29.html",
-    "href": "Seminars/2025-11-29.html",
-    "title": "Nov 29, 2025",
-    "section": "",
-    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (1)\n\n\n\nIn this talk, I will give an introductory overview of quantum field theories whose global symmetries are described by quantum groups rather than ordinary groups. I will explain why operators in such theories often become non-local and can be understood as endpoints of topological line operators. Using a simple example with \\(U_q(\\mathfrak{sl}_2)\\) symmetry, we will see how quantum groups constrain correlation functions and how these ideas help solve the model.\n\n\n\n\nVideo 2025-11-29\n\n\n\n\n\nNotes 2025-11-29\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)"
-  },
-  {
-    "objectID": "Seminars/2025-11-29.html#speaker",
-    "href": "Seminars/2025-11-29.html#speaker",
-    "title": "Nov 29, 2025",
-    "section": "",
-    "text": "Jiaxin Qiao\n\n\nQuantum Groups as Global Symmetries (1)\n\n\n\nIn this talk, I will give an introductory overview of quantum field theories whose global symmetries are described by quantum groups rather than ordinary groups. I will explain why operators in such theories often become non-local and can be understood as endpoints of topological line operators. Using a simple example with \\(U_q(\\mathfrak{sl}_2)\\) symmetry, we will see how quantum groups constrain correlation functions and how these ideas help solve the model.\n\n\n\n\nVideo 2025-11-29\n\n\n\n\n\nNotes 2025-11-29\n\n\n\n\n\nQuantum Groups as Global Symmetries (Barak Gabai, Victor Gorbenko, Jiaxin Qiao, Bernardo Zan and Aleksandr Zhabin)"
-  },
-  {
-    "objectID": "Seminars/2025-03-15.html",
-    "href": "Seminars/2025-03-15.html",
-    "title": "Mar 15, 2025",
-    "section": "",
-    "text": "Ran Luo\n\n\nAxiomatic Construction of TQFT\n\n\n\nIn this session, we began by exploring the boundaries in topological quantum field theory (TQFT), followed by a review of the notion of quantum anomalies and their implications. We then discussed how invariants can be described in a more axiomatic framework. The session continued with an investigation into boundary invariants and spin structures.\n\n\n\nVideo 2025-03-15\n\n\n\nNotes 2025-03-15\n\n\n\n\nTopological Quantum Field Theory (M. Atiyah)"
-  },
-  {
-    "objectID": "Seminars/2025-03-15.html#speaker",
-    "href": "Seminars/2025-03-15.html#speaker",
-    "title": "Mar 15, 2025",
-    "section": "",
-    "text": "Ran Luo\n\n\nAxiomatic Construction of TQFT\n\n\n\nIn this session, we began by exploring the boundaries in topological quantum field theory (TQFT), followed by a review of the notion of quantum anomalies and their implications. We then discussed how invariants can be described in a more axiomatic framework. The session continued with an investigation into boundary invariants and spin structures.\n\n\n\nVideo 2025-03-15\n\n\n\nNotes 2025-03-15\n\n\n\n\nTopological Quantum Field Theory (M. Atiyah)"
-  },
-  {
-    "objectID": "Seminars/2026-04-25(2).html",
-    "href": "Seminars/2026-04-25(2).html",
-    "title": "Apr 25, 2026",
-    "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (4)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-25\n\n\n\n/"
-  },
-  {
-    "objectID": "Seminars/2026-04-25(2).html#speaker",
-    "href": "Seminars/2026-04-25(2).html#speaker",
-    "title": "Apr 25, 2026",
-    "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (4)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-25\n\n\n\n/"
-  },
-  {
-    "objectID": "Seminars/2025-08-09.html",
-    "href": "Seminars/2025-08-09.html",
-    "title": "Aug 09, 2025",
-    "section": "",
-    "text": "Yuxiao Xie\n\n\nIntroduction to 2d Conformal Field Theory\n\n\n\nThe purpose of this talk is to interpret the main ingredients of two-dimensional Euclidean conformal field theory in terms of path integrals, including states, fields, the state-field correspondence, the Virasoro algebra, and operator product expansions. This led us to Segal’s axiomatization of conformal field theory, which defines a conformal field theory as a projective functor from the cobordism category of Riemann surfaces to the category of Hilbert spaces, whence the conformal bootstrap is understood as a consequence of the gluing axiom. This perspective has the advantage of elucidating the link between conformal field theory and conformal geometry—especially with Teichmüller theory—and, in the case of Liouville theory, it has recently been given a mathematically rigorous construction.\n\n\n\nVideo 2025-08-09\n\n\n\n共形场论的 Segal 公理化 (谢雨潇)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
-  },
-  {
-    "objectID": "Seminars/2025-08-09.html#speaker",
-    "href": "Seminars/2025-08-09.html#speaker",
-    "title": "Aug 09, 2025",
-    "section": "",
-    "text": "Yuxiao Xie\n\n\nIntroduction to 2d Conformal Field Theory\n\n\n\nThe purpose of this talk is to interpret the main ingredients of two-dimensional Euclidean conformal field theory in terms of path integrals, including states, fields, the state-field correspondence, the Virasoro algebra, and operator product expansions. This led us to Segal’s axiomatization of conformal field theory, which defines a conformal field theory as a projective functor from the cobordism category of Riemann surfaces to the category of Hilbert spaces, whence the conformal bootstrap is understood as a consequence of the gluing axiom. This perspective has the advantage of elucidating the link between conformal field theory and conformal geometry—especially with Teichmüller theory—and, in the case of Liouville theory, it has recently been given a mathematically rigorous construction.\n\n\n\nVideo 2025-08-09\n\n\n\n共形场论的 Segal 公理化 (谢雨潇)\n\n\n\n\nConformal Bootstrap in Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nPolyakov’s Formulation of 2d Bosonic String Theory (Colin Guillarmou, Rémi Rhodes, Vincent Vargas)\nSegal’s Axioms and Bootstrap for Liouville Theory (Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas)\nThe Definition of Conformal Field Theory (Graeme Segal)"
-  },
-  {
-    "objectID": "Seminars/2026-04-04.html",
-    "href": "Seminars/2026-04-04.html",
-    "title": "Apr 04, 2026",
-    "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (3)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-04\n\n\n\n/"
-  },
-  {
-    "objectID": "Seminars/2026-04-04.html#speaker",
-    "href": "Seminars/2026-04-04.html#speaker",
-    "title": "Apr 04, 2026",
-    "section": "",
-    "text": "Shaowu Zhang\n\n\nA Mini-Course on Non-Archimedean Geometry (3)\n\n\n\nThis mini-course is a gentle introduction to non-Archimedean geometry. We will introduce fundamental concepts such as classical rigid analytic spaces, the analytification functor, and Berkovich spaces, before applying this machinery to study p-adic differential equations. Time permitting, we will also explain recent applications of non-Archimedean geometry to enumerative and birational geometry.\n\n\n\nThere are no recordings of this mini-course.\n\n\n\nNotes 2026-04-04\n\n\n\n/"
+    "text": "Yiyi Wan\n\n\nAlgebraic structure of 2d rational conformal field theory (5/x)\n\n\n\nBuilding on the modular tensor category structure discussed in the previous seminar, this talk explores the additional algebraic data needed to describe an open–closed rational conformal field theory. The aim is to explain the geometric meaning and overall algebraic structure of the theory, leaving lengthy analytic proofs aside. If time permits, we will also discuss how boundary states arise naturally within this framework.\n\n\n\nVideo 2026-11-19\n\n\n\nNotes 2026-11-19\n\n\n\n\nOpen-string vertex algebras, tensor categories and operads (Yi-Zhi Huang, Liang Kong)\nOpen-closed field algebras (Liang Kong)"
   },
   {
     "objectID": "Puzzles/modular_structures.html",
