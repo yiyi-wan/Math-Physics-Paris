@@ -12,7 +12,7 @@ Algebraic structure of 2d rational conformal field theory(4/x)
 Under suitable conditions, Yizhi Huang proved that the category of modules of a vertex operator algebra admits a natural structure of modular tensor category. In this seminar, we will outline the main constructions and ideas underlying this result, including the roles of intertwining operators, the Verlinde formula, and the modular transformation matrix. Given the complexity of the theory, we will focus on the overall proof strategy and the meaning of the key structures, rather than verify every categorical axiom in detail.
 
 ### Video  
-[Video 2026-10-29](https://drive.google.com/file/d/19IZ1UdHGt9jaKDB_2Pj03smJX-bNRcE6/view?usp=sharing)
+[Video 2026-10-29](https://drive.google.com/file/d/15iaKluxfKZpzV7Ty3L_82Q9OI6UTjbr3/view?usp=sharing)
 
 ### Notes
 [Notes 2026-10-29]()

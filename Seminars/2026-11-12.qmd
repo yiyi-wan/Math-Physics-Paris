@@ -14,7 +14,7 @@ Anyon condensation provides a framework for understanding transitions between tw
 In this seminar, we will explore the mathematical description of this process in terms of condensable algebras and their module categories. This framework allows us to understand how excitations are identified, how new fusion structures emerge, and how confinement determines the surviving bulk excitations. The toric code will serve as a concrete example illustrating the relation between the original topological order and the resulting condensed phase. If time permits, we may also discuss non-Abelian anyon condensation, using the doubled-Ising theory to illustrate additional features such as the splitting of excitations.
 
 ### Video  
-[Video 2026-11-12](https://drive.google.com/file/d/1QiPLFp4Xt1fj92ytaby69g12RZWM3-TP/view?usp=sharing)
+[Video 2026-11-12](https://drive.google.com/file/d/1KMtIMzmJy0dLFmv7cF-snKY19DLyeW6l/view?usp=sharing)
 
 ### Notes
 [Notes 2026-11-12]()

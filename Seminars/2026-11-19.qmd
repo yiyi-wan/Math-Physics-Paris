@@ -12,7 +12,7 @@ Algebraic structure of 2d rational conformal field theory (5/x)
 Building on the modular tensor category structure discussed in the previous seminar, this talk explores the additional algebraic data needed to describe an open–closed rational conformal field theory. The aim is to explain the geometric meaning and overall algebraic structure of the theory, leaving lengthy analytic proofs aside. If time permits, we will also discuss how boundary states arise naturally within this framework.
 
 ### Video  
-[Video 2026-11-19](https://drive.google.com/file/d/19vfAtlYUtnoU4WTp48mNqi8qoovObvXy/view?usp=sharing)
+[Video 2026-11-19](https://drive.google.com/file/d/1JJQqYKij4j0WegvsojLFH_-mLkhWPuSw/view?usp=sharing)
 
 ### Notes
 [Notes 2026-11-19]()
